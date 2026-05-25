@@ -1,0 +1,62 @@
+2026-04-25 23:35:00,968 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-25 23:35:00,969 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=1
+2026-04-25 23:35:00,969 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=10
+2026-04-25 23:35:00,970 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:00 otm_steps=5
+2026-04-25 23:36:03,531 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-25 23:36:03,532 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=1
+2026-04-25 23:36:03,532 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=10
+2026-04-25 23:36:03,533 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:00 otm_steps=5
+2026-04-25 23:38:52,904 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-25 23:38:52,906 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=1
+2026-04-25 23:38:52,907 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=10
+2026-04-25 23:38:52,909 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:00 otm_steps=5
+2026-04-25 23:46:43,925 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-25 23:46:43,926 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=1
+2026-04-25 23:46:43,927 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=10
+2026-04-25 23:46:43,927 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:00 otm_steps=5
+2026-04-25 23:47:23,077 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-25 23:47:23,078 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=1
+2026-04-25 23:47:23,078 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=10
+2026-04-25 23:47:23,079 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:00 otm_steps=5
+2026-04-25 23:51:21,169 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-25 23:51:21,170 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=1
+2026-04-25 23:51:21,171 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=10
+2026-04-25 23:51:21,172 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:00 otm_steps=5
+2026-04-25 23:51:44,301 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-25 23:51:44,301 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=1
+2026-04-25 23:51:44,302 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=10
+2026-04-25 23:51:44,303 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:00 otm_steps=5
+2026-04-25 23:52:07,803 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-25 23:52:07,804 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=1
+2026-04-25 23:52:07,804 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=10
+2026-04-25 23:52:07,805 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:00 otm_steps=5
+2026-04-25 23:52:24,298 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-25 23:52:24,299 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=1
+2026-04-25 23:52:24,300 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=10
+2026-04-25 23:52:24,300 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:00 otm_steps=5
+2026-04-25 23:53:37,300 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-25 23:53:37,301 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=1
+2026-04-25 23:53:37,301 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=10
+2026-04-25 23:53:37,302 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:00 otm_steps=5
+2026-04-25 23:57:14,033 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-25 23:57:14,033 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=1
+2026-04-25 23:57:14,034 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=10
+2026-04-25 23:57:14,034 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:00 otm_steps=5
+2026-04-26 00:00:00,099 - INFO - Active session=BTC 00:00 STRANGLE trade_date=2026-04-26 entry=00:00 exit=09:30 otm_steps=10
+2026-04-26 00:00:00,101 - ERROR - Failed to save state: [Errno 2] No such file or directory: 'C:\\lambda_build\\strategy_server2\\strategies\\BTC_ShortStrangle\\strategies\\BTC_ShortStrangle\\positions.json.tmp'
+2026-04-26 00:00:00,688 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-04-26 00:00:00,690 - INFO - INTERNAL_POSITION_ENDPOINT not configured, skipping website position update
+2026-04-26 00:00:00,692 - INFO - State reset for trade_date=2026-04-26 session=STR2
+2026-04-26 00:00:01,455 - INFO - Universe expiry selected: 26-04-2026
+2026-04-26 00:00:01,865 - INFO - Starting INITIAL_ENTRY across 1 accounts for C-BTC-79400-260426
+2026-04-26 00:00:02,714 - INFO - [ac1] INITIAL_ENTRY sell order placed for C-BTC-79400-260426 qty=1 ref_price=5.32063957 entry_id=1290634992
+2026-04-26 00:00:03,424 - INFO - [ac1] SL order placed for C-BTC-79400-260426 qty=1 sl=16.0 sl_id=1290635019
+2026-04-26 00:00:03,427 - INFO - CALL trade taken: C-BTC-79400-260426 sell @ 5.32 | strike=79400.00 | sl=16.00 | reason=INITIAL_ENTRY
+2026-04-26 00:00:03,429 - INFO - Starting INITIAL_ENTRY across 1 accounts for P-BTC-75200-260426
+2026-04-26 00:00:04,315 - INFO - [ac1] INITIAL_ENTRY sell order placed for P-BTC-75200-260426 qty=1 ref_price=5.60552061 entry_id=1290635043
+2026-04-26 00:00:05,013 - INFO - [ac1] SL order placed for P-BTC-75200-260426 qty=1 sl=17.0 sl_id=1290635066
+2026-04-26 00:00:05,015 - INFO - PUT trade taken: P-BTC-75200-260426 sell @ 5.61 | strike=75200.00 | sl=17.00 | reason=INITIAL_ENTRY
+2026-04-26 00:00:05,016 - INFO - Session strikes selected: session=STR2 ATM=77400.00 step=200.00 call=C-BTC-79400-260426(79400.00) put=P-BTC-75200-260426(75200.00)
+2026-04-26 00:00:05,017 - ERROR - Failed to save state: [Errno 2] No such file or directory: 'C:\\lambda_build\\strategy_server2\\strategies\\BTC_ShortStrangle\\strategies\\BTC_ShortStrangle\\positions.json.tmp'
+2026-04-26 00:00:05,136 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-04-26 00:00:05,137 - INFO - INTERNAL_POSITION_ENDPOINT not configured, skipping website position update

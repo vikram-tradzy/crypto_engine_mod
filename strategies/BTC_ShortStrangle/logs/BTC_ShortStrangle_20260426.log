@@ -1,0 +1,102 @@
+2026-04-26 14:45:18,566 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-26 14:45:18,567 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=1
+2026-04-26 14:45:18,568 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=10
+2026-04-26 14:45:18,569 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:00 otm_steps=5
+2026-04-26 14:45:18,570 - INFO - Active session=BTC 09:35 STRANGLE trade_date=2026-04-26 entry=09:35 exit=17:00 otm_steps=5
+2026-04-26 14:45:18,570 - ERROR - Failed to save state: [Errno 2] No such file or directory: 'C:\\lambda_build\\strategy_server2\\strategies\\BTC_ShortStrangle\\strategies\\BTC_ShortStrangle\\positions.json.tmp'
+2026-04-26 14:45:19,303 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-04-26 14:45:19,304 - INFO - INTERNAL_POSITION_ENDPOINT not configured, skipping website position update
+2026-04-26 14:45:19,305 - INFO - State reset for trade_date=2026-04-26 session=STR1
+2026-04-26 14:45:20,750 - INFO - Universe expiry selected: 26-04-2026
+2026-04-26 14:45:21,168 - INFO - Starting INITIAL_ENTRY across 1 accounts for C-BTC-79000-260426
+2026-04-26 14:45:22,104 - INFO - [ac1] INITIAL_ENTRY sell order placed for C-BTC-79000-260426 qty=1 ref_price=3.51001646 entry_id=1291099961
+2026-04-26 14:45:22,756 - INFO - [ac1] SL order placed for C-BTC-79000-260426 qty=1 sl=11.0 sl_id=1291099971
+2026-04-26 14:45:22,759 - INFO - CALL trade taken: C-BTC-79000-260426 sell @ 3.51 | strike=79000.00 | sl=11.00 | reason=INITIAL_ENTRY
+2026-04-26 14:45:22,760 - INFO - Starting INITIAL_ENTRY across 1 accounts for P-BTC-77000-260426
+2026-04-26 14:45:23,637 - INFO - [ac1] INITIAL_ENTRY sell order placed for P-BTC-77000-260426 qty=1 ref_price=2.90089501 entry_id=1291099986
+2026-04-26 14:45:24,292 - INFO - [ac1] SL order placed for P-BTC-77000-260426 qty=1 sl=9.0 sl_id=1291099997
+2026-04-26 14:45:24,295 - INFO - PUT trade taken: P-BTC-77000-260426 sell @ 2.90 | strike=77000.00 | sl=9.00 | reason=INITIAL_ENTRY
+2026-04-26 14:45:24,296 - INFO - Session strikes selected: session=STR1 ATM=78000.00 step=200.00 call=C-BTC-79000-260426(79000.00) put=P-BTC-77000-260426(77000.00)
+2026-04-26 14:45:24,297 - ERROR - Failed to save state: [Errno 2] No such file or directory: 'C:\\lambda_build\\strategy_server2\\strategies\\BTC_ShortStrangle\\strategies\\BTC_ShortStrangle\\positions.json.tmp'
+2026-04-26 14:45:24,444 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-04-26 14:45:24,445 - INFO - INTERNAL_POSITION_ENDPOINT not configured, skipping website position update
+2026-04-26 15:09:44,323 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-26 15:09:44,325 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=1
+2026-04-26 15:09:44,325 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=10
+2026-04-26 15:09:44,326 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:00 otm_steps=5
+2026-04-26 15:09:44,328 - INFO - Active session=BTC 09:35 STRANGLE trade_date=2026-04-26 entry=09:35 exit=17:00 otm_steps=5
+2026-04-26 15:09:44,329 - ERROR - Failed to save state: [Errno 2] No such file or directory: 'C:\\lambda_build\\strategy_server2\\strategies\\BTC_ShortStrangle\\strategies\\BTC_ShortStrangle\\positions.json'
+2026-04-26 15:09:45,000 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-04-26 15:09:45,002 - INFO - INTERNAL_POSITION_ENDPOINT not configured, skipping website position update
+2026-04-26 15:09:45,002 - INFO - State reset for trade_date=2026-04-26 session=STR1
+2026-04-26 15:09:47,421 - INFO - Universe expiry selected: 26-04-2026
+2026-04-26 15:09:47,832 - INFO - Starting INITIAL_ENTRY across 1 accounts for C-BTC-79000-260426
+2026-04-26 15:09:48,777 - INFO - [ac1] INITIAL_ENTRY sell order placed for C-BTC-79000-260426 qty=1 ref_price=3.18290793 entry_id=1291117160
+2026-04-26 15:09:49,508 - INFO - [ac1] SL order placed for C-BTC-79000-260426 qty=1 sl=10.0 sl_id=1291117173
+2026-04-26 15:09:49,512 - INFO - CALL trade taken: C-BTC-79000-260426 sell @ 3.18 | strike=79000.00 | sl=10.00 | reason=INITIAL_ENTRY
+2026-04-26 15:09:49,513 - INFO - Starting INITIAL_ENTRY across 1 accounts for P-BTC-77000-260426
+2026-04-26 15:09:50,730 - INFO - [ac1] INITIAL_ENTRY sell order placed for P-BTC-77000-260426 qty=1 ref_price=2.92121068 entry_id=1291117183
+2026-04-26 15:19:26,075 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-04-26 15:19:26,076 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=1.5 accounts=1
+2026-04-26 15:19:26,077 - INFO - Configured session=BTC 00:00 STRANGLE entry=15:30 exit=15:40 otm_steps=3
+2026-04-26 15:19:26,078 - INFO - Configured session=BTC 09:35 STRANGLE entry=15:19 exit=15:23 otm_steps=3
+2026-04-26 15:19:26,079 - INFO - Active session=BTC 09:35 STRANGLE trade_date=2026-04-26 entry=15:19 exit=15:23 otm_steps=3
+2026-04-26 15:19:26,797 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-04-26 15:19:28,089 - INFO - Position update sent successfully
+2026-04-26 15:19:28,093 - INFO - State reset for trade_date=2026-04-26 session=STR1
+2026-04-26 15:19:30,700 - INFO - Universe expiry selected: 26-04-2026
+2026-04-26 15:19:31,115 - INFO - Starting INITIAL_ENTRY across 1 accounts for C-BTC-78600-260426
+2026-04-26 15:19:32,062 - INFO - [ac1] INITIAL_ENTRY sell order placed for C-BTC-78600-260426 qty=1 ref_price=7.33299133 entry_id=1291123985
+2026-04-26 15:19:32,714 - INFO - [ac1] SL order placed for C-BTC-78600-260426 qty=1 sl=11.0 sl_id=1291123993
+2026-04-26 15:19:32,718 - INFO - CALL trade taken: C-BTC-78600-260426 sell @ 7.33 | strike=78600.00 | sl=11.00 | reason=INITIAL_ENTRY
+2026-04-26 15:19:32,719 - INFO - Starting INITIAL_ENTRY across 1 accounts for P-BTC-77400-260426
+2026-04-26 15:19:33,561 - INFO - [ac1] INITIAL_ENTRY sell order placed for P-BTC-77400-260426 qty=1 ref_price=11.31217056 entry_id=1291124007
+2026-04-26 15:19:34,339 - INFO - [ac1] SL order placed for P-BTC-77400-260426 qty=1 sl=17.0 sl_id=1291124020
+2026-04-26 15:19:34,343 - INFO - PUT trade taken: P-BTC-77400-260426 sell @ 11.31 | strike=77400.00 | sl=17.00 | reason=INITIAL_ENTRY
+2026-04-26 15:19:34,344 - INFO - Session strikes selected: session=STR1 ATM=78000.00 step=200.00 call=C-BTC-78600-260426(78600.00) put=P-BTC-77400-260426(77400.00)
+2026-04-26 15:19:34,466 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-04-26 15:19:35,538 - INFO - Position update sent successfully
+2026-04-26 15:23:00,664 - INFO - Starting EOD_EXIT across 1 accounts for C-BTC-78600-260426
+2026-04-26 15:23:01,693 - INFO - [ac1] SL cancelled. id=1291123993
+2026-04-26 15:23:02,558 - INFO - [ac1] EOD_EXIT exit order placed for C-BTC-78600-260426 qty=1 exit_id=1291126315
+2026-04-26 15:23:02,563 - INFO - CALL exit triggered: C-BTC-78600-260426 | reason=EOD_EXIT | last_ref_entry=7.33
+2026-04-26 15:23:02,697 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-04-26 15:23:03,867 - INFO - Position update sent successfully
+2026-04-26 15:23:03,871 - INFO - Starting EOD_EXIT across 1 accounts for P-BTC-77400-260426
+2026-04-26 15:23:04,602 - INFO - [ac1] SL cancelled. id=1291124020
+2026-04-26 15:23:05,527 - INFO - [ac1] EOD_EXIT exit order placed for P-BTC-77400-260426 qty=1 exit_id=1291126345
+2026-04-26 15:23:05,531 - INFO - PUT exit triggered: P-BTC-77400-260426 | reason=EOD_EXIT | last_ref_entry=11.31
+2026-04-26 15:23:05,638 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-04-26 15:23:06,980 - INFO - Position update sent successfully
+2026-04-26 15:23:06,987 - INFO - Session exit complete outside active window for 2026-04-26 session=STR1
+2026-04-26 15:23:06,988 - INFO - No active session. Waiting for next configured window.
+2026-04-26 15:30:00,262 - INFO - Active session=BTC 00:00 STRANGLE trade_date=2026-04-26 entry=15:30 exit=15:40 otm_steps=3
+2026-04-26 15:30:00,471 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-04-26 15:30:01,848 - INFO - Position update sent successfully
+2026-04-26 15:30:01,851 - INFO - State reset for trade_date=2026-04-26 session=STR2
+2026-04-26 15:30:02,392 - INFO - Universe expiry selected: 26-04-2026
+2026-04-26 15:30:02,803 - INFO - Starting INITIAL_ENTRY across 1 accounts for C-BTC-78600-260426
+2026-04-26 15:30:03,704 - INFO - [ac1] INITIAL_ENTRY sell order placed for C-BTC-78600-260426 qty=1 ref_price=8.52572359 entry_id=1291131000
+2026-04-26 15:30:04,362 - INFO - [ac1] SL order placed for C-BTC-78600-260426 qty=1 sl=13.0 sl_id=1291131017
+2026-04-26 15:30:04,367 - INFO - CALL trade taken: C-BTC-78600-260426 sell @ 8.53 | strike=78600.00 | sl=13.00 | reason=INITIAL_ENTRY
+2026-04-26 15:30:04,368 - INFO - Starting INITIAL_ENTRY across 1 accounts for P-BTC-77400-260426
+2026-04-26 15:30:05,331 - INFO - [ac1] INITIAL_ENTRY sell order placed for P-BTC-77400-260426 qty=1 ref_price=5.83229443 entry_id=1291131028
+2026-04-26 15:30:05,991 - INFO - [ac1] SL order placed for P-BTC-77400-260426 qty=1 sl=9.0 sl_id=1291131046
+2026-04-26 15:30:05,995 - INFO - PUT trade taken: P-BTC-77400-260426 sell @ 5.83 | strike=77400.00 | sl=9.00 | reason=INITIAL_ENTRY
+2026-04-26 15:30:05,996 - INFO - Session strikes selected: session=STR2 ATM=78000.00 step=200.00 call=C-BTC-78600-260426(78600.00) put=P-BTC-77400-260426(77400.00)
+2026-04-26 15:30:06,109 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-04-26 15:30:07,015 - INFO - Position update sent successfully
+2026-04-26 15:40:00,490 - INFO - Starting EOD_EXIT across 1 accounts for C-BTC-78600-260426
+2026-04-26 15:40:01,603 - INFO - [ac1] SL cancelled. id=1291131017
+2026-04-26 15:40:02,435 - INFO - [ac1] EOD_EXIT exit order placed for C-BTC-78600-260426 qty=1 exit_id=1291138246
+2026-04-26 15:40:02,440 - INFO - CALL exit triggered: C-BTC-78600-260426 | reason=EOD_EXIT | last_ref_entry=8.53
+2026-04-26 15:40:02,690 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-04-26 15:40:04,472 - INFO - Position update sent successfully
+2026-04-26 15:40:04,476 - INFO - Starting EOD_EXIT across 1 accounts for P-BTC-77400-260426
+2026-04-26 15:40:05,312 - INFO - [ac1] SL cancelled. id=1291131046
+2026-04-26 15:40:06,257 - INFO - [ac1] EOD_EXIT exit order placed for P-BTC-77400-260426 qty=1 exit_id=1291138300
+2026-04-26 15:40:06,262 - INFO - PUT exit triggered: P-BTC-77400-260426 | reason=EOD_EXIT | last_ref_entry=5.83
+2026-04-26 15:40:06,423 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-04-26 15:40:07,894 - INFO - Position update sent successfully
+2026-04-26 15:40:07,900 - INFO - Session exit complete outside active window for 2026-04-26 session=STR2
+2026-04-26 15:40:07,901 - INFO - No active session. Waiting for next configured window.

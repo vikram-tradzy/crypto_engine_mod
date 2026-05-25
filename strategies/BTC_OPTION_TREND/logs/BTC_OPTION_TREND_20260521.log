@@ -1,0 +1,167 @@
+2026-05-21 19:19:10,108 - INFO - --- BTC_OPTION_TREND STRATEGY STARTED ---
+2026-05-21 19:19:10,111 - INFO - symbol=BTCUSD underlying=BTC qty=1 accounts=1
+2026-05-21 19:19:10,115 - INFO - Configured session=BTC 18:00 OTM5 TRIGGER BUY entry=18:00 exit=17:00 otm_steps=5
+2026-05-21 19:19:10,119 - INFO - Resetting positions on start as per configuration
+2026-05-21 19:19:11,542 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-21 19:19:13,466 - INFO - Position update sent successfully
+2026-05-21 19:19:13,472 - INFO - Active session=BTC 18:00 OTM5 TRIGGER BUY trade_date=2026-05-21 entry=18:00 exit=17:00 otm_steps=5
+2026-05-21 19:19:13,711 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-21 19:19:15,233 - INFO - Position update sent successfully
+2026-05-21 19:19:15,237 - INFO - State reset for trade_date=2026-05-21 session=STR1
+2026-05-21 19:19:17,476 - INFO - Universe expiry selected: 22-05-2026
+2026-05-21 19:19:18,396 - INFO - CALL virtual mark created: C-BTC-77400-220526 entry_ref=236.29 | trigger=248.00 | strike=77400.00
+2026-05-21 19:19:18,398 - INFO - PUT virtual mark created: P-BTC-76200-220526 entry_ref=227.91 | trigger=239.00 | strike=76200.00
+2026-05-21 19:19:18,400 - INFO - Session strikes marked: session=STR1 ATM=76800.00 step=100.00 call=C-BTC-77400-220526(77400.00) put=P-BTC-76200-220526(76200.00)
+2026-05-21 19:19:18,638 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-21 19:19:19,986 - INFO - Position update sent successfully
+2026-05-21 19:19:36,804 - INFO - Universe expiry selected: 22-05-2026
+2026-05-21 19:19:37,145 - INFO - Refreshed live users before order placement. active_users=27
+2026-05-21 19:19:37,148 - INFO - Starting STOPLOSS_TRIGGER_BUY across 25 executable accounts for P-BTC-76200-220526
+2026-05-21 19:19:37,702 - ERROR - [asksaran.biostathelp@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,705 - ERROR - [nicepolyplast@yahoo.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,817 - ERROR - [mnsh301@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,821 - ERROR - [sachin.c9099@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,824 - ERROR - [anm2780@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,851 - ERROR - [shekhar.thorat@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,941 - ERROR - [hitulshingala@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,945 - ERROR - [captgourav@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,947 - ERROR - [er.mohdahmad@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,950 - ERROR - [kathirvelusivakumar@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,951 - ERROR - [neerajrajput14300@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,955 - ERROR - [jithu.000@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,957 - ERROR - [gurvinder.official101@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,960 - ERROR - [rahuldeav@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,962 - ERROR - [palash.15jain@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,964 - ERROR - [psubrat009@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,965 - ERROR - [72myid@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,967 - ERROR - [himanshuvasani1974@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,969 - ERROR - [rajesharya22@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,971 - ERROR - [rajiv.mittra@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:37,977 - ERROR - [venkata.velpula@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:38,125 - ERROR - [tpaspharma@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:38,266 - ERROR - [visionplusbrd@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-76200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:19:38,599 - INFO - [kashikarvikram94@gmail.com] STOPLOSS_TRIGGER_BUY buy order placed for P-BTC-76200-220526 qty=1 ref_price=240.55658567 entry_id=1325819921
+2026-05-21 19:19:39,116 - INFO - [vikramkashikar01@gmail.com] STOPLOSS_TRIGGER_BUY buy order placed for P-BTC-76200-220526 qty=1 ref_price=240.55658567 entry_id=1325819934
+2026-05-21 19:19:39,358 - INFO - [kashikarvikram94@gmail.com] SL order placed for P-BTC-76200-220526 qty=1 sl=24.0 sl_id=1325819958
+2026-05-21 19:19:39,933 - INFO - [vikramkashikar01@gmail.com] SL order placed for P-BTC-76200-220526 qty=1 sl=24.0 sl_id=1325819975
+2026-05-21 19:19:39,946 - INFO - PUT buy triggered: P-BTC-76200-220526 buy @ 240.56 | strike=76200.00 | sl=24.00
+2026-05-21 19:19:40,510 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-21 19:19:42,155 - INFO - Position update sent successfully
+2026-05-21 19:20:05,318 - INFO - Refreshed live users before order placement. active_users=27
+2026-05-21 19:20:05,319 - INFO - Updating trailing stop-loss across 25 executable accounts for P-BTC-76200-220526
+2026-05-21 19:20:05,685 - ERROR - [jithu.000@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=100 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:05,690 - ERROR - [captgourav@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=450 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:05,725 - ERROR - [sachin.c9099@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=100 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:05,729 - ERROR - [er.mohdahmad@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=1 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:05,944 - ERROR - [rahuldeav@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=200 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:05,999 - ERROR - [psubrat009@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=100 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,003 - ERROR - [gurvinder.official101@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=200 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,004 - ERROR - [palash.15jain@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=1 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,006 - ERROR - [himanshuvasani1974@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=500 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,009 - ERROR - [rajesharya22@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=15 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,011 - ERROR - [nicepolyplast@yahoo.com] Trailing SL update failed for P-BTC-76200-220526 qty=1 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,014 - ERROR - [72myid@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=500 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,017 - ERROR - [asksaran.biostathelp@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=100 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,019 - ERROR - [rajiv.mittra@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=50 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,021 - ERROR - [anm2780@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=100 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,024 - ERROR - [mnsh301@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=50 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,026 - ERROR - [hitulshingala@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=100 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,029 - ERROR - [kathirvelusivakumar@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=100 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,031 - ERROR - [neerajrajput14300@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=100 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,093 - ERROR - [shekhar.thorat@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=215 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,096 - ERROR - [tpaspharma@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=100 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,126 - ERROR - [venkata.velpula@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=1 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,131 - ERROR - [visionplusbrd@gmail.com] Trailing SL update failed for P-BTC-76200-220526 qty=200 sl=34.0 error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:20:06,495 - INFO - [vikramkashikar01@gmail.com] SL cancelled. id=1325819975
+2026-05-21 19:20:06,533 - INFO - [kashikarvikram94@gmail.com] SL cancelled. id=1325819958
+2026-05-21 19:20:07,160 - INFO - [vikramkashikar01@gmail.com] Trailing SL updated for P-BTC-76200-220526 qty=1 sl=34.0 sl_id=1325820742
+2026-05-21 19:20:07,235 - INFO - [kashikarvikram94@gmail.com] Trailing SL updated for P-BTC-76200-220526 qty=1 sl=34.0 sl_id=1325820745
+2026-05-21 19:20:07,246 - INFO - PUT trailing SL updated: P-BTC-76200-220526 | option_entry=240.56 | option_now=251.66 | sl=34.00
+2026-05-21 19:20:07,645 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-21 19:20:09,134 - INFO - Position update sent successfully
+2026-05-21 19:21:03,097 - INFO - Universe expiry selected: 22-05-2026
+2026-05-21 19:21:03,371 - INFO - Refreshed live users before order placement. active_users=27
+2026-05-21 19:21:03,376 - INFO - Starting STOPLOSS_TRIGGER_BUY across 25 executable accounts for C-BTC-77400-220526
+2026-05-21 19:21:03,667 - ERROR - [er.mohdahmad@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,671 - ERROR - [rahuldeav@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,674 - ERROR - [neerajrajput14300@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,676 - ERROR - [jithu.000@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,679 - ERROR - [psubrat009@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,681 - ERROR - [hitulshingala@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,688 - ERROR - [palash.15jain@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,690 - ERROR - [asksaran.biostathelp@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,692 - ERROR - [gurvinder.official101@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,695 - ERROR - [72myid@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,698 - ERROR - [mnsh301@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,832 - ERROR - [shekhar.thorat@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,836 - ERROR - [tpaspharma@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,839 - ERROR - [venkata.velpula@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,841 - ERROR - [visionplusbrd@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:03,996 - ERROR - [captgourav@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:04,000 - ERROR - [kathirvelusivakumar@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:04,002 - ERROR - [himanshuvasani1974@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:04,004 - ERROR - [nicepolyplast@yahoo.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:04,005 - ERROR - [rajiv.mittra@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:04,007 - ERROR - [anm2780@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:04,010 - ERROR - [rajesharya22@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:04,012 - ERROR - [sachin.c9099@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for C-BTC-77400-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-21 19:21:04,416 - INFO - [kashikarvikram94@gmail.com] STOPLOSS_TRIGGER_BUY buy order placed for C-BTC-77400-220526 qty=1 ref_price=248.70443743 entry_id=1325822298
+2026-05-21 19:21:04,737 - INFO - [vikramkashikar01@gmail.com] STOPLOSS_TRIGGER_BUY buy order placed for C-BTC-77400-220526 qty=1 ref_price=248.70443743 entry_id=1325822306
+2026-05-21 19:21:05,150 - INFO - [kashikarvikram94@gmail.com] SL order placed for C-BTC-77400-220526 qty=1 sl=25.0 sl_id=1325822321
+2026-05-21 19:21:05,432 - INFO - [vikramkashikar01@gmail.com] SL order placed for C-BTC-77400-220526 qty=1 sl=25.0 sl_id=1325822334
+2026-05-21 19:21:05,445 - INFO - CALL buy triggered: C-BTC-77400-220526 buy @ 248.70 | strike=77400.00 | sl=25.00
+2026-05-21 19:21:05,865 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-21 19:21:07,805 - INFO - Position update sent successfully
+2026-05-21 20:35:03,465 - INFO - --- BTC_OPTION_TREND STRATEGY STARTED ---
+2026-05-21 20:35:03,467 - INFO - symbol=BTCUSD underlying=BTC qty=1 accounts=1
+2026-05-21 20:35:03,468 - INFO - Configured session=BTC 18:00 OTM5 TRIGGER BUY entry=18:00 exit=17:00 otm_steps=5
+2026-05-21 20:35:03,468 - INFO - Resetting positions on start as per configuration
+2026-05-21 20:35:04,677 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-21 20:35:06,334 - INFO - Position update sent successfully
+2026-05-21 20:35:06,338 - INFO - Active session=BTC 18:00 OTM5 TRIGGER BUY trade_date=2026-05-21 entry=18:00 exit=17:00 otm_steps=5
+2026-05-21 20:35:06,491 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-21 20:35:07,511 - INFO - Position update sent successfully
+2026-05-21 20:35:07,513 - INFO - State reset for trade_date=2026-05-21 session=STR1
+2026-05-21 20:35:08,934 - INFO - Universe expiry selected: 22-05-2026
+2026-05-21 20:35:09,855 - INFO - CALL virtual mark created: C-BTC-77600-220526 entry_ref=180.46 | trigger=189.00 | strike=77600.00
+2026-05-21 20:35:09,856 - INFO - PUT virtual mark created: P-BTC-76600-220526 entry_ref=223.02 | trigger=234.00 | strike=76600.00
+2026-05-21 20:35:09,857 - INFO - Session strikes marked: session=STR1 ATM=77100.00 step=100.00 call=C-BTC-77600-220526(77600.00) put=P-BTC-76600-220526(76600.00)
+2026-05-21 20:35:10,009 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-21 20:35:11,030 - INFO - Position update sent successfully
+2026-05-21 20:35:40,876 - INFO - Universe expiry selected: 22-05-2026
+2026-05-21 20:35:40,928 - INFO - Refreshed live users before order placement. active_users=1
+2026-05-21 20:35:40,929 - INFO - Starting STOPLOSS_TRIGGER_BUY across 1 executable accounts for P-BTC-76500-220526
+2026-05-21 20:35:41,935 - INFO - [kashikarvikram94@gmail.com] STOPLOSS_TRIGGER_BUY buy order placed for P-BTC-76500-220526 qty=1 ref_price=203.91772775 entry_id=1325933054
+2026-05-21 20:35:42,742 - INFO - [kashikarvikram94@gmail.com] SL order placed for P-BTC-76500-220526 qty=1 sl=20.0 sl_id=1325933064
+2026-05-21 20:35:42,745 - INFO - PUT buy triggered: P-BTC-76500-220526 buy @ 203.92 | strike=76500.00 | sl=20.00
+2026-05-21 20:35:43,242 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-21 20:35:44,372 - INFO - Position update sent successfully
+2026-05-21 20:36:55,411 - INFO - PUT trailing SL updated: P-BTC-76500-220526 | option_entry=203.92 | option_now=222.18 | sl=30.00
+2026-05-21 20:36:55,800 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-21 20:36:57,103 - INFO - Position update sent successfully
+2026-05-21 20:37:01,107 - INFO - PUT trailing SL updated: P-BTC-76500-220526 | option_entry=203.92 | option_now=231.36 | sl=40.00
+2026-05-21 20:37:01,750 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-21 20:37:02,848 - INFO - Position update sent successfully
+2026-05-21 20:37:05,851 - INFO - PUT trailing SL updated: P-BTC-76500-220526 | option_entry=203.92 | option_now=236.91 | sl=50.00
+2026-05-21 20:37:06,477 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-21 20:37:08,050 - INFO - Position update sent successfully
+2026-05-21 20:43:49,864 - INFO - Universe expiry selected: 22-05-2026
+2026-05-21 20:43:50,044 - INFO - Refreshed live users before order placement. active_users=1
+2026-05-21 20:43:50,045 - INFO - Starting STOPLOSS_TRIGGER_BUY across 1 executable accounts for C-BTC-77600-220526
+2026-05-21 20:43:51,075 - INFO - [kashikarvikram94@gmail.com] STOPLOSS_TRIGGER_BUY buy order placed for C-BTC-77600-220526 qty=1 ref_price=189.49745097 entry_id=1325943022
+2026-05-21 20:43:51,756 - INFO - [kashikarvikram94@gmail.com] SL order placed for C-BTC-77600-220526 qty=1 sl=19.0 sl_id=1325943076
+2026-05-21 20:43:51,759 - INFO - CALL buy triggered: C-BTC-77600-220526 buy @ 189.50 | strike=77600.00 | sl=19.00
+2026-05-21 20:43:52,365 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-21 20:43:54,017 - INFO - Position update sent successfully
+2026-05-21 20:43:58,021 - INFO - CALL trailing SL updated: C-BTC-77600-220526 | option_entry=189.50 | option_now=213.47 | sl=39.00
+2026-05-21 20:43:58,695 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-21 20:44:01,079 - INFO - Position update sent successfully
+2026-05-21 20:44:03,083 - INFO - CALL trailing SL updated: C-BTC-77600-220526 | option_entry=189.50 | option_now=220.86 | sl=49.00
+2026-05-21 20:44:03,925 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-21 20:44:05,209 - INFO - Position update sent successfully
+2026-05-21 20:51:35,460 - INFO - CALL trailing SL updated: C-BTC-77600-220526 | option_entry=189.50 | option_now=230.75 | sl=59.00
+2026-05-21 20:51:35,868 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-21 20:51:37,094 - INFO - Position update sent successfully
+2026-05-21 20:52:55,141 - INFO - CALL trailing SL updated: C-BTC-77600-220526 | option_entry=189.50 | option_now=241.06 | sl=69.00
+2026-05-21 20:52:55,725 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-21 20:52:57,121 - INFO - Position update sent successfully

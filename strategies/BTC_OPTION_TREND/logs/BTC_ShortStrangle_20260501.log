@@ -1,0 +1,159 @@
+2026-05-01 19:04:42,276 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-01 19:04:42,277 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=2
+2026-05-01 19:04:42,277 - INFO - Configured session=BTC 00:00 STRANGLE entry=19:02 exit=19:10 otm_steps=10
+2026-05-01 19:04:42,278 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:15 otm_steps=5
+2026-05-01 19:04:42,279 - INFO - Active session=BTC 00:00 STRANGLE trade_date=2026-05-01 entry=19:02 exit=19:10 otm_steps=10
+2026-05-01 19:04:43,039 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 19:04:44,439 - INFO - Position update sent successfully
+2026-05-01 19:04:44,442 - INFO - State reset for trade_date=2026-05-01 session=STR2
+2026-05-01 19:04:45,687 - INFO - Universe expiry selected: 02-05-2026
+2026-05-01 19:04:46,245 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-01 19:04:46,246 - INFO - Starting INITIAL_ENTRY across 2 accounts for C-BTC-79800-020526
+2026-05-01 19:04:46,494 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for C-BTC-79800-020526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8814:b1c9:5445:602e:15f3:d15b'}}
+2026-05-01 19:04:47,185 - INFO - [kashikarvikram94@gmail.com] INITIAL_ENTRY sell order placed for C-BTC-79800-020526 qty=1 ref_price=83.74780467 entry_id=1298129481
+2026-05-01 19:04:47,894 - INFO - [kashikarvikram94@gmail.com] SL order placed for C-BTC-79800-020526 qty=1 sl=251.0 sl_id=1298129515
+2026-05-01 19:04:47,898 - INFO - CALL trade taken: C-BTC-79800-020526 sell @ 83.75 | strike=79800.00 | sl=251.00 | reason=INITIAL_ENTRY
+2026-05-01 19:04:47,956 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-01 19:04:47,957 - INFO - Starting INITIAL_ENTRY across 2 accounts for P-BTC-76400-020526
+2026-05-01 19:04:48,393 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76400-020526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8814:b1c9:5445:602e:15f3:d15b'}}
+2026-05-01 19:04:48,962 - INFO - [kashikarvikram94@gmail.com] INITIAL_ENTRY sell order placed for P-BTC-76400-020526 qty=1 ref_price=40.23521877 entry_id=1298129541
+2026-05-01 19:04:49,702 - INFO - [kashikarvikram94@gmail.com] SL order placed for P-BTC-76400-020526 qty=1 sl=121.0 sl_id=1298129578
+2026-05-01 19:04:49,705 - INFO - PUT trade taken: P-BTC-76400-020526 sell @ 40.24 | strike=76400.00 | sl=121.00 | reason=INITIAL_ENTRY
+2026-05-01 19:04:49,706 - INFO - Session strikes selected: session=STR2 ATM=78400.00 step=200.00 call=C-BTC-79800-020526(79800.00) put=P-BTC-76400-020526(76400.00)
+2026-05-01 19:04:49,866 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 19:04:50,840 - INFO - Position update sent successfully
+2026-05-01 19:07:49,425 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-01 19:07:49,426 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=2
+2026-05-01 19:07:49,427 - INFO - Configured session=BTC 00:00 STRANGLE entry=20:00 exit=20:10 otm_steps=10
+2026-05-01 19:07:49,428 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:15 otm_steps=5
+2026-05-01 19:07:49,597 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-01 19:07:49,598 - INFO - Starting EOD_EXIT across 2 accounts for C-BTC-79800-020526
+2026-05-01 19:07:49,601 - INFO - [mnsh301@gmail.com] Skipping exit for C-BTC-79800-020526: No entry record found.
+2026-05-01 19:07:50,300 - WARNING - [kashikarvikram94@gmail.com] SL cancel failed. id=1298129515 error={'code': 'open_order_not_found'}
+2026-05-01 19:07:50,993 - ERROR - [kashikarvikram94@gmail.com] EOD_EXIT exit failed for C-BTC-79800-020526. error={'code': 'no_position_for_reduce_only'}
+2026-05-01 19:07:50,996 - INFO - CALL exit triggered: C-BTC-79800-020526 | reason=EOD_EXIT | last_ref_entry=83.75
+2026-05-01 19:07:51,604 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 19:07:52,641 - INFO - Position update sent successfully
+2026-05-01 19:07:52,722 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-01 19:07:52,723 - INFO - Starting EOD_EXIT across 2 accounts for P-BTC-76400-020526
+2026-05-01 19:07:52,725 - INFO - [mnsh301@gmail.com] Skipping exit for P-BTC-76400-020526: No entry record found.
+2026-05-01 19:07:53,461 - WARNING - [kashikarvikram94@gmail.com] SL cancel failed. id=1298129578 error={'code': 'open_order_not_found'}
+2026-05-01 19:07:54,128 - ERROR - [kashikarvikram94@gmail.com] EOD_EXIT exit failed for P-BTC-76400-020526. error={'code': 'no_position_for_reduce_only'}
+2026-05-01 19:07:54,131 - INFO - PUT exit triggered: P-BTC-76400-020526 | reason=EOD_EXIT | last_ref_entry=40.24
+2026-05-01 19:07:54,287 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 19:07:55,036 - INFO - Position update sent successfully
+2026-05-01 19:07:55,040 - INFO - Session exit complete outside active window for 2026-05-01 session=STR2
+2026-05-01 19:08:36,277 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-01 19:08:36,278 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=2
+2026-05-01 19:08:36,279 - INFO - Configured session=BTC 00:00 STRANGLE entry=20:00 exit=20:10 otm_steps=10
+2026-05-01 19:08:36,279 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:15 otm_steps=5
+2026-05-01 20:00:00,733 - INFO - Active session=BTC 00:00 STRANGLE trade_date=2026-05-01 entry=20:00 exit=20:10 otm_steps=10
+2026-05-01 20:10:00,090 - INFO - No active session. Waiting for next configured window.
+2026-05-01 20:20:07,596 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-01 20:20:07,600 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=2
+2026-05-01 20:20:07,601 - INFO - Configured session=BTC 00:00 STRANGLE entry=20:00 exit=09:30 otm_steps=10
+2026-05-01 20:20:07,602 - INFO - Configured session=BTC 09:35 STRANGLE entry=20:20 exit=20:30 otm_steps=5
+2026-05-01 20:20:07,603 - INFO - Active session=BTC 00:00 STRANGLE trade_date=2026-05-01 entry=20:00 exit=09:30 otm_steps=10
+2026-05-01 20:20:08,703 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 20:20:10,524 - INFO - Position update sent successfully
+2026-05-01 20:20:10,530 - INFO - State reset for trade_date=2026-05-01 session=STR2
+2026-05-01 20:20:13,348 - INFO - Universe expiry selected: 02-05-2026
+2026-05-01 20:20:13,901 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-01 20:20:13,903 - INFO - Starting INITIAL_ENTRY across 2 accounts for C-BTC-80200-020526
+2026-05-01 20:20:14,091 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for C-BTC-80200-020526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8814:b1c9:5445:602e:15f3:d15b'}}
+2026-05-01 20:20:15,247 - INFO - [kashikarvikram94@gmail.com] INITIAL_ENTRY sell order placed for C-BTC-80200-020526 qty=1 ref_price=43.35548325 entry_id=1298287855
+2026-05-01 20:20:15,989 - INFO - [kashikarvikram94@gmail.com] SL order placed for C-BTC-80200-020526 qty=1 sl=130.0 sl_id=1298287895
+2026-05-01 20:20:15,995 - INFO - CALL trade taken: C-BTC-80200-020526 sell @ 43.36 | strike=80200.00 | sl=130.00 | reason=INITIAL_ENTRY
+2026-05-01 20:20:16,211 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-01 20:20:16,212 - INFO - Starting INITIAL_ENTRY across 2 accounts for P-BTC-76400-020526
+2026-05-01 20:20:16,652 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76400-020526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8814:b1c9:5445:602e:15f3:d15b'}}
+2026-05-01 20:20:17,199 - INFO - [kashikarvikram94@gmail.com] INITIAL_ENTRY sell order placed for P-BTC-76400-020526 qty=1 ref_price=33.97175728 entry_id=1298287935
+2026-05-01 20:20:17,914 - INFO - [kashikarvikram94@gmail.com] SL order placed for P-BTC-76400-020526 qty=1 sl=102.0 sl_id=1298287977
+2026-05-01 20:20:17,917 - INFO - PUT trade taken: P-BTC-76400-020526 sell @ 33.97 | strike=76400.00 | sl=102.00 | reason=INITIAL_ENTRY
+2026-05-01 20:20:17,919 - INFO - Session strikes selected: session=STR2 ATM=78400.00 step=200.00 call=C-BTC-80200-020526(80200.00) put=P-BTC-76400-020526(76400.00)
+2026-05-01 20:20:18,104 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 20:20:19,336 - INFO - Position update sent successfully
+2026-05-01 20:20:20,410 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-01 20:20:20,411 - INFO - Starting EOD_EXIT across 2 accounts for C-BTC-80200-020526
+2026-05-01 20:20:20,415 - INFO - [mnsh301@gmail.com] Skipping exit for C-BTC-80200-020526: No entry record found.
+2026-05-01 20:20:21,242 - INFO - [kashikarvikram94@gmail.com] SL cancelled. id=1298287895
+2026-05-01 20:20:22,089 - INFO - [kashikarvikram94@gmail.com] EOD_EXIT exit order placed for C-BTC-80200-020526 qty=1 exit_id=1298288132
+2026-05-01 20:20:22,093 - INFO - CALL exit triggered: C-BTC-80200-020526 | reason=EOD_EXIT | last_ref_entry=43.36
+2026-05-01 20:20:22,205 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 20:20:23,139 - INFO - Position update sent successfully
+2026-05-01 20:20:23,218 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-01 20:20:23,220 - INFO - Starting EOD_EXIT across 2 accounts for P-BTC-76400-020526
+2026-05-01 20:20:23,224 - INFO - [mnsh301@gmail.com] Skipping exit for P-BTC-76400-020526: No entry record found.
+2026-05-01 20:20:24,004 - INFO - [kashikarvikram94@gmail.com] SL cancelled. id=1298287977
+2026-05-01 20:20:24,905 - INFO - [kashikarvikram94@gmail.com] EOD_EXIT exit order placed for P-BTC-76400-020526 qty=1 exit_id=1298288265
+2026-05-01 20:20:24,908 - INFO - PUT exit triggered: P-BTC-76400-020526 | reason=EOD_EXIT | last_ref_entry=33.97
+2026-05-01 20:20:25,116 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 20:20:26,269 - INFO - Position update sent successfully
+2026-05-01 20:20:26,276 - INFO - Session exit complete for 2026-05-01 session=STR2
+2026-05-01 20:21:15,511 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-01 20:21:15,512 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=2
+2026-05-01 20:21:15,513 - INFO - Configured session=BTC 00:00 STRANGLE entry=20:21 exit=20:30 otm_steps=10
+2026-05-01 20:21:15,514 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:20 exit=17:30 otm_steps=5
+2026-05-01 20:21:15,515 - INFO - Active session=BTC 00:00 STRANGLE trade_date=2026-05-01 entry=20:21 exit=20:30 otm_steps=10
+2026-05-01 20:22:19,267 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-01 20:22:19,269 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=2
+2026-05-01 20:22:19,270 - INFO - Configured session=BTC 00:00 STRANGLE entry=20:21 exit=20:30 otm_steps=10
+2026-05-01 20:22:19,271 - INFO - Configured session=BTC 09:35 STRANGLE entry=20:21 exit=21:30 otm_steps=5
+2026-05-01 20:22:19,273 - INFO - Active session=BTC 00:00 STRANGLE trade_date=2026-05-01 entry=20:21 exit=20:30 otm_steps=10
+2026-05-01 20:22:20,350 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 20:22:21,754 - INFO - Position update sent successfully
+2026-05-01 20:22:21,758 - INFO - State reset for trade_date=2026-05-01 session=STR2
+2026-05-01 20:22:24,227 - INFO - Universe expiry selected: 02-05-2026
+2026-05-01 20:22:24,890 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-01 20:22:24,892 - INFO - Starting INITIAL_ENTRY across 2 accounts for C-BTC-80200-020526
+2026-05-01 20:22:25,544 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for C-BTC-80200-020526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8814:b1c9:5445:602e:15f3:d15b'}}
+2026-05-01 20:22:25,873 - INFO - [kashikarvikram94@gmail.com] INITIAL_ENTRY sell order placed for C-BTC-80200-020526 qty=1 ref_price=49.65058017 entry_id=1298292701
+2026-05-01 20:22:26,696 - INFO - [kashikarvikram94@gmail.com] SL order placed for C-BTC-80200-020526 qty=1 sl=149.0 sl_id=1298292740
+2026-05-01 20:22:26,700 - INFO - CALL trade taken: C-BTC-80200-020526 sell @ 49.65 | strike=80200.00 | sl=149.00 | reason=INITIAL_ENTRY
+2026-05-01 20:22:26,765 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-01 20:22:26,767 - INFO - Starting INITIAL_ENTRY across 2 accounts for P-BTC-76400-020526
+2026-05-01 20:22:27,110 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76400-020526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8814:b1c9:5445:602e:15f3:d15b'}}
+2026-05-01 20:22:27,778 - INFO - [kashikarvikram94@gmail.com] INITIAL_ENTRY sell order placed for P-BTC-76400-020526 qty=1 ref_price=29.31891522 entry_id=1298292777
+2026-05-01 20:22:28,437 - INFO - [kashikarvikram94@gmail.com] SL order placed for P-BTC-76400-020526 qty=1 sl=88.0 sl_id=1298292807
+2026-05-01 20:22:28,440 - INFO - PUT trade taken: P-BTC-76400-020526 sell @ 29.32 | strike=76400.00 | sl=88.00 | reason=INITIAL_ENTRY
+2026-05-01 20:22:28,442 - INFO - Session strikes selected: session=STR2 ATM=78400.00 step=200.00 call=C-BTC-80200-020526(80200.00) put=P-BTC-76400-020526(76400.00)
+2026-05-01 20:22:28,698 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 20:22:29,853 - INFO - Position update sent successfully
+2026-05-01 20:30:00,081 - INFO - Active session=BTC 09:35 STRANGLE trade_date=2026-05-01 entry=20:21 exit=21:30 otm_steps=5
+2026-05-01 20:30:00,425 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 20:30:01,662 - INFO - Position update sent successfully
+2026-05-01 20:30:01,666 - INFO - State reset for trade_date=2026-05-01 session=STR1
+2026-05-01 20:30:03,091 - INFO - Universe expiry selected: 02-05-2026
+2026-05-01 20:30:03,719 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-01 20:30:03,721 - INFO - Starting INITIAL_ENTRY across 2 accounts for C-BTC-79400-020526
+2026-05-01 20:30:03,909 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for C-BTC-79400-020526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8814:b1c9:5445:602e:15f3:d15b'}}
+2026-05-01 20:30:04,628 - INFO - [kashikarvikram94@gmail.com] INITIAL_ENTRY sell order placed for C-BTC-79400-020526 qty=1 ref_price=108.01295817 entry_id=1298303427
+2026-05-01 20:30:05,361 - INFO - [kashikarvikram94@gmail.com] SL order placed for C-BTC-79400-020526 qty=1 sl=324.0 sl_id=1298303449
+2026-05-01 20:30:05,369 - INFO - CALL trade taken: C-BTC-79400-020526 sell @ 108.01 | strike=79400.00 | sl=324.00 | reason=INITIAL_ENTRY
+2026-05-01 20:30:05,455 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-01 20:30:05,456 - INFO - Starting INITIAL_ENTRY across 2 accounts for P-BTC-77400-020526
+2026-05-01 20:30:05,632 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for P-BTC-77400-020526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8814:b1c9:5445:602e:15f3:d15b'}}
+2026-05-01 20:30:06,349 - INFO - [kashikarvikram94@gmail.com] INITIAL_ENTRY sell order placed for P-BTC-77400-020526 qty=1 ref_price=123.33496132 entry_id=1298303466
+2026-05-01 20:30:07,090 - INFO - [kashikarvikram94@gmail.com] SL order placed for P-BTC-77400-020526 qty=1 sl=370.0 sl_id=1298303488
+2026-05-01 20:30:07,095 - INFO - PUT trade taken: P-BTC-77400-020526 sell @ 123.33 | strike=77400.00 | sl=370.00 | reason=INITIAL_ENTRY
+2026-05-01 20:30:07,096 - INFO - Session strikes selected: session=STR1 ATM=78400.00 step=200.00 call=C-BTC-79400-020526(79400.00) put=P-BTC-77400-020526(77400.00)
+2026-05-01 20:30:07,257 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 20:30:08,504 - INFO - Position update sent successfully
+2026-05-01 21:30:01,558 - INFO - Refreshed live users before order placement. active_users=3
+2026-05-01 21:30:01,564 - INFO - Starting EOD_EXIT across 3 accounts for C-BTC-79400-020526
+2026-05-01 21:30:01,579 - INFO - [mnsh301@gmail.com] Skipping exit for C-BTC-79400-020526: No entry record found.
+2026-05-01 21:30:02,383 - INFO - [kashikarvikram94@gmail.com] SL cancelled. id=1298303449
+2026-05-01 21:30:03,348 - INFO - [kashikarvikram94@gmail.com] EOD_EXIT exit order placed for C-BTC-79400-020526 qty=1 exit_id=1298393231
+2026-05-01 21:30:03,355 - INFO - CALL exit triggered: C-BTC-79400-020526 | reason=EOD_EXIT | last_ref_entry=108.01
+2026-05-01 21:30:04,414 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 21:30:05,857 - INFO - Position update sent successfully
+2026-05-01 21:30:05,949 - INFO - Refreshed live users before order placement. active_users=3
+2026-05-01 21:30:05,952 - INFO - Starting EOD_EXIT across 3 accounts for P-BTC-77400-020526
+2026-05-01 21:30:05,960 - INFO - [mnsh301@gmail.com] Skipping exit for P-BTC-77400-020526: No entry record found.
+2026-05-01 21:30:06,706 - INFO - [kashikarvikram94@gmail.com] SL cancelled. id=1298303488
+2026-05-01 21:30:07,627 - INFO - [kashikarvikram94@gmail.com] EOD_EXIT exit order placed for P-BTC-77400-020526 qty=1 exit_id=1298393420
+2026-05-01 21:30:07,632 - INFO - PUT exit triggered: P-BTC-77400-020526 | reason=EOD_EXIT | last_ref_entry=123.33
+2026-05-01 21:30:07,983 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-01 21:30:09,301 - INFO - Position update sent successfully
+2026-05-01 21:30:09,319 - INFO - Session exit complete outside active window for 2026-05-01 session=STR1
+2026-05-01 21:30:09,321 - INFO - No active session. Waiting for next configured window.

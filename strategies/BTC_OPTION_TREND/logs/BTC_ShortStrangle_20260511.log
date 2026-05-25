@@ -1,0 +1,343 @@
+2026-05-11 22:22:32,070 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-11 22:22:32,073 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 target_multiplier=0.9 accounts=22
+2026-05-11 22:22:32,075 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=6 trade_days=MON,TUE,WED,THU,SAT
+2026-05-11 22:22:32,077 - INFO - Configured session=BTC 09:35 STRANGLE entry=22:23 exit=22:26 otm_steps=5 trade_days=MON,TUE,WED,THU,SAT
+2026-05-11 22:22:32,079 - INFO - Resetting positions on start as per configuration
+2026-05-11 22:22:34,951 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 22:22:37,522 - INFO - Position update sent successfully
+2026-05-11 22:23:00,542 - INFO - Active session=BTC 09:35 STRANGLE trade_date=2026-05-11 entry=22:23 exit=22:26 otm_steps=5
+2026-05-11 22:23:00,732 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 22:23:02,124 - INFO - Position update sent successfully
+2026-05-11 22:23:02,127 - INFO - State reset for trade_date=2026-05-11 session=STR1
+2026-05-11 22:23:04,042 - INFO - Universe expiry selected: 12-05-2026
+2026-05-11 22:23:05,076 - INFO - Refreshed live users before order placement. active_users=22
+2026-05-11 22:23:05,077 - INFO - Starting INITIAL_ENTRY across 22 accounts for C-BTC-82600-120526
+2026-05-11 22:23:05,128 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,129 - ERROR - [kashikarvikram94@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,130 - ERROR - [kathirvelusivakumar@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,131 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,132 - ERROR - [nareshkotak21@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,133 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,134 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,135 - ERROR - [rahuldeav@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,137 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,138 - ERROR - [rajiv.mittra@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,139 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,139 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,140 - ERROR - [er.mohdahmad@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,142 - ERROR - [shekhar.thorat@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,143 - ERROR - [ghoricha.k@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,145 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,146 - ERROR - [gurvinder.official101@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,147 - ERROR - [himanshuvasani1974@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,148 - ERROR - [hitulshingala@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,154 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,156 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,157 - ERROR - [vikramkashikar01@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,160 - INFO - CALL trade taken: C-BTC-82600-120526 sell @ 103.33 | strike=82600.00 | sl=310.00 | target=93.00 | reason=INITIAL_ENTRY
+2026-05-11 22:23:05,319 - INFO - Refreshed live users before order placement. active_users=22
+2026-05-11 22:23:05,320 - INFO - Starting INITIAL_ENTRY across 22 accounts for P-BTC-80600-120526
+2026-05-11 22:23:05,331 - ERROR - [kashikarvikram94@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,333 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,334 - ERROR - [kathirvelusivakumar@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,335 - ERROR - [hitulshingala@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,336 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,337 - ERROR - [himanshuvasani1974@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,337 - ERROR - [nareshkotak21@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,338 - ERROR - [gurvinder.official101@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,340 - ERROR - [ghoricha.k@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,341 - ERROR - [er.mohdahmad@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,342 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,342 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,343 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,345 - ERROR - [shekhar.thorat@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,346 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,347 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,348 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,348 - ERROR - [rajiv.mittra@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,350 - ERROR - [rahuldeav@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,356 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,357 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,359 - ERROR - [vikramkashikar01@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:23:05,361 - INFO - PUT trade taken: P-BTC-80600-120526 sell @ 94.49 | strike=80600.00 | sl=283.00 | target=85.00 | reason=INITIAL_ENTRY
+2026-05-11 22:23:05,362 - INFO - Session strikes selected: session=STR1 ATM=81600.00 step=200.00 call=C-BTC-82600-120526(82600.00) put=P-BTC-80600-120526(80600.00)
+2026-05-11 22:23:05,658 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 22:23:07,026 - INFO - Position update sent successfully
+2026-05-11 22:27:21,984 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-11 22:27:21,986 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 target_multiplier=0.9 accounts=22
+2026-05-11 22:27:21,987 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=6 trade_days=MON,TUE,WED,THU,SAT
+2026-05-11 22:27:21,988 - INFO - Configured session=BTC 09:35 STRANGLE entry=22:28 exit=22:30 otm_steps=5 trade_days=MON,TUE,WED,THU,SAT
+2026-05-11 22:27:21,989 - INFO - Resetting positions on start as per configuration
+2026-05-11 22:27:23,240 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 22:27:24,530 - INFO - Position update sent successfully
+2026-05-11 22:28:00,545 - INFO - Active session=BTC 09:35 STRANGLE trade_date=2026-05-11 entry=22:28 exit=22:30 otm_steps=5
+2026-05-11 22:28:00,985 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 22:28:03,000 - INFO - Position update sent successfully
+2026-05-11 22:28:03,003 - INFO - State reset for trade_date=2026-05-11 session=STR1
+2026-05-11 22:28:06,728 - INFO - Universe expiry selected: 12-05-2026
+2026-05-11 22:28:07,738 - INFO - Refreshed live users before order placement. active_users=22
+2026-05-11 22:28:07,739 - INFO - Starting INITIAL_ENTRY across 22 accounts for C-BTC-82600-120526
+2026-05-11 22:28:07,763 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,764 - ERROR - [kashikarvikram94@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,766 - ERROR - [kathirvelusivakumar@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,767 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,768 - ERROR - [nareshkotak21@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,769 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,771 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,772 - ERROR - [rahuldeav@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,774 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,775 - ERROR - [rajiv.mittra@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,776 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,777 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,778 - ERROR - [er.mohdahmad@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,779 - ERROR - [shekhar.thorat@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,780 - ERROR - [ghoricha.k@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,781 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,782 - ERROR - [gurvinder.official101@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,783 - ERROR - [himanshuvasani1974@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,784 - ERROR - [hitulshingala@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,790 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,792 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,793 - ERROR - [vikramkashikar01@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,796 - INFO - CALL trade taken: C-BTC-82600-120526 sell @ 100.64 | strike=82600.00 | sl=302.00 | target=90.60 | reason=INITIAL_ENTRY
+2026-05-11 22:28:07,946 - INFO - Refreshed live users before order placement. active_users=22
+2026-05-11 22:28:07,947 - INFO - Starting INITIAL_ENTRY across 22 accounts for P-BTC-80600-120526
+2026-05-11 22:28:07,964 - ERROR - [kashikarvikram94@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,966 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,966 - ERROR - [kathirvelusivakumar@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,967 - ERROR - [hitulshingala@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,968 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,969 - ERROR - [himanshuvasani1974@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,970 - ERROR - [nareshkotak21@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,971 - ERROR - [gurvinder.official101@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,972 - ERROR - [ghoricha.k@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,973 - ERROR - [er.mohdahmad@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,975 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,977 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,979 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,980 - ERROR - [shekhar.thorat@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,981 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,983 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,986 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,987 - ERROR - [rajiv.mittra@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,988 - ERROR - [rahuldeav@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,995 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,997 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:07,998 - ERROR - [vikramkashikar01@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:28:08,001 - INFO - PUT trade taken: P-BTC-80600-120526 sell @ 93.69 | strike=80600.00 | sl=281.00 | target=84.30 | reason=INITIAL_ENTRY
+2026-05-11 22:28:08,003 - INFO - Session strikes selected: session=STR1 ATM=81600.00 step=200.00 call=C-BTC-82600-120526(82600.00) put=P-BTC-80600-120526(80600.00)
+2026-05-11 22:28:08,307 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 22:28:10,292 - INFO - Position update sent successfully
+2026-05-11 22:30:53,447 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-11 22:30:53,448 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 target_multiplier=0.9 accounts=22
+2026-05-11 22:30:53,449 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=6 trade_days=MON,TUE,WED,THU,SAT
+2026-05-11 22:30:53,450 - INFO - Configured session=BTC 09:35 STRANGLE entry=22:28 exit=22:35 otm_steps=5 trade_days=MON,TUE,WED,THU,SAT
+2026-05-11 22:30:53,451 - INFO - Resetting positions on start as per configuration
+2026-05-11 22:30:54,794 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 22:30:56,031 - INFO - Position update sent successfully
+2026-05-11 22:30:56,033 - INFO - Active session=BTC 09:35 STRANGLE trade_date=2026-05-11 entry=22:28 exit=22:35 otm_steps=5
+2026-05-11 22:30:56,244 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 22:30:57,487 - INFO - Position update sent successfully
+2026-05-11 22:30:57,490 - INFO - State reset for trade_date=2026-05-11 session=STR1
+2026-05-11 22:30:58,799 - INFO - Universe expiry selected: 12-05-2026
+2026-05-11 22:30:59,778 - INFO - Refreshed live users before order placement. active_users=22
+2026-05-11 22:30:59,780 - INFO - Starting INITIAL_ENTRY across 22 accounts for C-BTC-82600-120526
+2026-05-11 22:30:59,799 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,801 - ERROR - [kashikarvikram94@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,803 - ERROR - [kathirvelusivakumar@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,804 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,805 - ERROR - [nareshkotak21@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,806 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,808 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,810 - ERROR - [rahuldeav@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,812 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,815 - ERROR - [rajiv.mittra@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,817 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,819 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,822 - ERROR - [er.mohdahmad@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,823 - ERROR - [shekhar.thorat@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,825 - ERROR - [ghoricha.k@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,827 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,829 - ERROR - [gurvinder.official101@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,830 - ERROR - [himanshuvasani1974@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,832 - ERROR - [hitulshingala@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,838 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,841 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,843 - ERROR - [vikramkashikar01@gmail.com] INITIAL_ENTRY entry failed for C-BTC-82600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,847 - INFO - CALL trade taken: C-BTC-82600-120526 sell @ 88.48 | strike=82600.00 | sl=265.00 | target=79.60 | reason=INITIAL_ENTRY
+2026-05-11 22:30:59,972 - INFO - Refreshed live users before order placement. active_users=22
+2026-05-11 22:30:59,973 - INFO - Starting INITIAL_ENTRY across 22 accounts for P-BTC-80600-120526
+2026-05-11 22:30:59,986 - ERROR - [kashikarvikram94@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,987 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,987 - ERROR - [kathirvelusivakumar@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,989 - ERROR - [hitulshingala@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,990 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,991 - ERROR - [himanshuvasani1974@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,993 - ERROR - [nareshkotak21@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,994 - ERROR - [gurvinder.official101@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,995 - ERROR - [ghoricha.k@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,996 - ERROR - [er.mohdahmad@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,997 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,998 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:30:59,999 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:31:00,000 - ERROR - [shekhar.thorat@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:31:00,001 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:31:00,002 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:31:00,002 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:31:00,003 - ERROR - [rajiv.mittra@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:31:00,006 - ERROR - [rahuldeav@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:31:00,012 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:31:00,014 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:31:00,015 - ERROR - [vikramkashikar01@gmail.com] INITIAL_ENTRY entry failed for P-BTC-80600-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 22:31:00,018 - INFO - PUT trade taken: P-BTC-80600-120526 sell @ 103.85 | strike=80600.00 | sl=312.00 | target=93.50 | reason=INITIAL_ENTRY
+2026-05-11 22:31:00,019 - INFO - Session strikes selected: session=STR1 ATM=81600.00 step=200.00 call=C-BTC-82600-120526(82600.00) put=P-BTC-80600-120526(80600.00)
+2026-05-11 22:31:00,276 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 22:31:01,511 - INFO - Position update sent successfully
+2026-05-11 22:31:22,600 - INFO - Refreshed live users before order placement. active_users=22
+2026-05-11 22:31:22,601 - INFO - Recording TARGET hit across 22 accounts for C-BTC-82600-120526
+2026-05-11 22:31:22,607 - INFO - [anm2780@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,608 - INFO - [asksaran.biostathelp@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,608 - INFO - [captgourav@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,609 - INFO - [er.mohdahmad@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,610 - INFO - [ghoricha.k@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,610 - INFO - [gurvinder.official101@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,611 - INFO - [himanshuvasani1974@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,612 - INFO - [hitulshingala@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,614 - INFO - [jithu.000@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,615 - INFO - [kashikarvikram94@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,616 - INFO - [kathirvelusivakumar@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,617 - INFO - [mnsh301@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,618 - INFO - [nareshkotak21@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,619 - INFO - [neerajrajput14300@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,620 - INFO - [nicepolyplast@yahoo.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,621 - INFO - [rahuldeav@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,621 - INFO - [rajiv.mittra@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,622 - INFO - [sachin.c9099@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,624 - INFO - [shekhar.thorat@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,625 - INFO - [tpaspharma@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,626 - INFO - [vikramkashikar01@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,627 - INFO - [visionplusbrd@gmail.com] target recorded for C-BTC-82600-120526 target_id=None sl_id=None
+2026-05-11 22:31:22,630 - INFO - CALL target hit: C-BTC-82600-120526 @ 77.20 | entry=88.48 | target=79.60
+2026-05-11 22:31:22,828 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 22:31:23,822 - INFO - Position update sent successfully
+2026-05-11 23:45:04,863 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-11 23:45:04,865 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=22
+2026-05-11 23:45:04,866 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=6
+2026-05-11 23:45:04,866 - INFO - Configured session=BTC 09:35 STRANGLE entry=23:45 exit=23:48 otm_steps=5
+2026-05-11 23:45:04,868 - INFO - Resetting positions on start as per configuration
+2026-05-11 23:45:06,695 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 23:45:09,554 - INFO - Position update sent successfully
+2026-05-11 23:45:09,557 - INFO - Active session=BTC 09:35 STRANGLE trade_date=2026-05-11 entry=23:45 exit=23:48 otm_steps=5
+2026-05-11 23:45:10,595 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 23:45:12,301 - INFO - Position update sent successfully
+2026-05-11 23:45:12,304 - INFO - State reset for trade_date=2026-05-11 session=STR1
+2026-05-11 23:45:14,565 - INFO - Universe expiry selected: 12-05-2026
+2026-05-11 23:45:15,717 - INFO - Refreshed live users before order placement. active_users=22
+2026-05-11 23:45:15,719 - INFO - Starting INITIAL_ENTRY across 22 accounts for C-BTC-83000-120526
+2026-05-11 23:45:15,742 - ERROR - [rajiv.mittra@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,743 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,744 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,746 - ERROR - [er.mohdahmad@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,747 - ERROR - [shekhar.thorat@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,748 - ERROR - [ghoricha.k@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,749 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,750 - ERROR - [gurvinder.official101@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,751 - ERROR - [himanshuvasani1974@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,752 - ERROR - [hitulshingala@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,753 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,754 - ERROR - [kashikarvikram94@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,755 - ERROR - [kathirvelusivakumar@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,756 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,757 - ERROR - [nareshkotak21@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,758 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,760 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,761 - ERROR - [rahuldeav@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,763 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,767 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,768 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,770 - ERROR - [vikramkashikar01@gmail.com] INITIAL_ENTRY entry failed for C-BTC-83000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:15,772 - INFO - CALL trade taken: C-BTC-83000-120526 sell @ 65.83 | strike=83000.00 | sl=197.00 | reason=INITIAL_ENTRY
+2026-05-11 23:45:16,059 - INFO - Refreshed live users before order placement. active_users=22
+2026-05-11 23:45:16,060 - INFO - Starting INITIAL_ENTRY across 22 accounts for P-BTC-81000-120526
+2026-05-11 23:45:16,074 - ERROR - [kashikarvikram94@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,076 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,076 - ERROR - [hitulshingala@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,077 - ERROR - [himanshuvasani1974@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,078 - ERROR - [gurvinder.official101@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,080 - ERROR - [ghoricha.k@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,080 - ERROR - [er.mohdahmad@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,081 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,086 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,088 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,089 - ERROR - [kathirvelusivakumar@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,090 - ERROR - [mnsh301@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,091 - ERROR - [nareshkotak21@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,092 - ERROR - [rajiv.mittra@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,093 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,094 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,095 - ERROR - [rahuldeav@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,096 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,098 - ERROR - [shekhar.thorat@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,101 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,102 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,103 - ERROR - [vikramkashikar01@gmail.com] INITIAL_ENTRY entry failed for P-BTC-81000-120526. error=Cannot connect to host api.india.delta.exchange:443 ssl:default [Could not contact DNS servers]
+2026-05-11 23:45:16,105 - INFO - PUT trade taken: P-BTC-81000-120526 sell @ 70.90 | strike=81000.00 | sl=213.00 | reason=INITIAL_ENTRY
+2026-05-11 23:45:16,106 - INFO - Session strikes selected: session=STR1 ATM=82000.00 step=200.00 call=C-BTC-83000-120526(83000.00) put=P-BTC-81000-120526(81000.00)
+2026-05-11 23:45:16,539 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 23:45:20,238 - INFO - Position update sent successfully
+2026-05-11 23:48:00,625 - INFO - Refreshed live users before order placement. active_users=22
+2026-05-11 23:48:00,626 - INFO - Starting EOD_EXIT across 22 accounts for C-BTC-83000-120526
+2026-05-11 23:48:00,636 - INFO - [anm2780@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,638 - INFO - [asksaran.biostathelp@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,638 - INFO - [captgourav@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,639 - INFO - [er.mohdahmad@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,640 - INFO - [ghoricha.k@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,642 - INFO - [gurvinder.official101@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,643 - INFO - [himanshuvasani1974@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,643 - INFO - [hitulshingala@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,644 - INFO - [jithu.000@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,645 - INFO - [kashikarvikram94@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,646 - INFO - [kathirvelusivakumar@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,647 - INFO - [mnsh301@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,649 - INFO - [nareshkotak21@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,649 - INFO - [neerajrajput14300@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,650 - INFO - [nicepolyplast@yahoo.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,651 - INFO - [rahuldeav@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,653 - INFO - [rajiv.mittra@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,654 - INFO - [sachin.c9099@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,655 - INFO - [shekhar.thorat@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,656 - INFO - [tpaspharma@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,657 - INFO - [vikramkashikar01@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,658 - INFO - [visionplusbrd@gmail.com] Skipping exit for C-BTC-83000-120526: No entry record found.
+2026-05-11 23:48:00,661 - INFO - CALL exit triggered: C-BTC-83000-120526 | reason=EOD_EXIT | last_ref_entry=65.83
+2026-05-11 23:48:01,021 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 23:48:04,608 - INFO - Position update sent successfully
+2026-05-11 23:48:04,803 - INFO - Refreshed live users before order placement. active_users=22
+2026-05-11 23:48:04,804 - INFO - Starting EOD_EXIT across 22 accounts for P-BTC-81000-120526
+2026-05-11 23:48:04,813 - INFO - [anm2780@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,815 - INFO - [asksaran.biostathelp@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,816 - INFO - [captgourav@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,817 - INFO - [er.mohdahmad@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,817 - INFO - [ghoricha.k@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,818 - INFO - [gurvinder.official101@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,819 - INFO - [himanshuvasani1974@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,820 - INFO - [hitulshingala@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,821 - INFO - [jithu.000@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,823 - INFO - [kashikarvikram94@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,825 - INFO - [kathirvelusivakumar@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,825 - INFO - [mnsh301@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,826 - INFO - [nareshkotak21@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,827 - INFO - [neerajrajput14300@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,828 - INFO - [nicepolyplast@yahoo.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,829 - INFO - [rahuldeav@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,829 - INFO - [rajiv.mittra@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,830 - INFO - [sachin.c9099@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,832 - INFO - [shekhar.thorat@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,833 - INFO - [tpaspharma@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,834 - INFO - [vikramkashikar01@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,835 - INFO - [visionplusbrd@gmail.com] Skipping exit for P-BTC-81000-120526: No entry record found.
+2026-05-11 23:48:04,839 - INFO - PUT exit triggered: P-BTC-81000-120526 | reason=EOD_EXIT | last_ref_entry=70.90
+2026-05-11 23:48:05,205 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-11 23:48:07,254 - INFO - Position update sent successfully
+2026-05-11 23:48:07,259 - INFO - Session exit complete outside active window for 2026-05-11 session=STR1
+2026-05-11 23:48:07,260 - INFO - No active session. Waiting for next configured window.

@@ -1,0 +1,95 @@
+{
+  "trade_date": "2026-05-22",
+  "call": {
+    "side": "call",
+    "status": "EXPIRED",
+    "qty": 1,
+    "marked_symbol": "C-BTC-78000-220526",
+    "marked_product_id": 133046,
+    "marked_strike_price": 78000.0,
+    "marked_entry_price": 31.16872441,
+    "marked_stoploss_price": 33.0,
+    "trade_taken": false,
+    "watch_started_at": "2026-05-22 11:44:07",
+    "last_action_time": "2026-05-22 17:00:00",
+    "exit_reason": "EOD_EXIT"
+  },
+  "put": {
+    "side": "put",
+    "status": "CLOSED",
+    "qty": 1,
+    "trade_taken": true,
+    "marked_symbol": "P-BTC-77000-220526",
+    "marked_product_id": 133043,
+    "marked_strike_price": 77000.0,
+    "marked_entry_price": 33.74585792,
+    "marked_stoploss_price": 35.0,
+    "symbol": "P-BTC-77000-220526",
+    "product_id": 133043,
+    "strike_price": 77000.0,
+    "entry_price": 35.42446076,
+    "initial_sl_price": 32.0,
+    "sl_price": 32.0,
+    "order_report": [
+      {
+        "account": "kashikarvikram94@gmail.com",
+        "qty": {
+          "total_qty": 1,
+          "current_open_qty": 1
+        },
+        "orders": {
+          "entry": 1326609056,
+          "sl": 1326609090
+        },
+        "entry_reference_price": 35.42446076,
+        "sl_price": 32.0
+      },
+      {
+        "account": "nareshkotak21@gmail.com",
+        "qty": {
+          "total_qty": 50,
+          "current_open_qty": 50
+        },
+        "orders": {},
+        "entry_reference_price": 35.42446076,
+        "sl_price": 32.0
+      }
+    ],
+    "entry_reason": "STOPLOSS_TRIGGER_BUY",
+    "entry_time": "2026-05-22 11:45:12",
+    "trigger_time": "2026-05-22 11:45:12",
+    "highest_option_price": 43.16699795,
+    "trail_steps_applied": 0,
+    "last_action_time": "2026-05-22 12:16:38",
+    "exit_reason": "TRAILING_SL_HIT",
+    "exit_price": 31.25151594,
+    "exit_time": "2026-05-22 12:16:38"
+  },
+  "meta": {
+    "selection_done": true,
+    "expiry": "22-05-2026",
+    "selection": {
+      "call": {
+        "symbol": "C-BTC-78000-220526",
+        "product_id": 133046,
+        "strike_price": 78000.0,
+        "chain_mark_price": 31.16872441
+      },
+      "put": {
+        "symbol": "P-BTC-77000-220526",
+        "product_id": 133043,
+        "strike_price": 77000.0,
+        "chain_mark_price": 33.74585792
+      },
+      "meta": {
+        "spot_price": 77489.6,
+        "atm_strike": 77500.0,
+        "strike_step": 100.0,
+        "otm_steps": 5
+      }
+    },
+    "selection_time": "2026-05-22 11:44:04",
+    "session_key": "STR1",
+    "session_trade_date": "2026-05-22"
+  }
+}

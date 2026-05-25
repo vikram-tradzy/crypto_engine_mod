@@ -1,0 +1,7 @@
+2026-05-25 19:13:58,002 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-25 19:13:58,004 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=27
+2026-05-25 19:13:58,007 - INFO - Configured session=BTC 00:00 STRANGLE entry=00:00 exit=09:30 otm_steps=6
+2026-05-25 19:13:58,008 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:30 exit=16:59 otm_steps=5
+2026-05-25 19:13:58,027 - INFO - Resetting positions on start as per configuration
+2026-05-25 19:13:59,167 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-25 19:14:00,729 - INFO - Position update sent successfully

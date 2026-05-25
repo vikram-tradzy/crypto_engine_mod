@@ -1,0 +1,192 @@
+2026-05-04 19:16:57,930 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-04 19:16:57,931 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=11
+2026-05-04 19:16:57,932 - INFO - Configured session=BTC 00:00 STRANGLE entry=19:17 exit=19:19 otm_steps=10
+2026-05-04 19:16:57,932 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:30 otm_steps=5
+2026-05-04 19:17:00,934 - INFO - Active session=BTC 00:00 STRANGLE trade_date=2026-05-04 entry=19:17 exit=19:19 otm_steps=10
+2026-05-04 19:17:01,876 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-04 19:17:03,887 - INFO - Position update sent successfully
+2026-05-04 19:17:03,889 - INFO - State reset for trade_date=2026-05-04 session=STR2
+2026-05-04 19:17:04,715 - INFO - Universe expiry selected: 05-05-2026
+2026-05-04 19:17:05,291 - INFO - Refreshed live users before order placement. active_users=11
+2026-05-04 19:17:05,292 - INFO - Starting INITIAL_ENTRY across 11 accounts for C-BTC-81000-050526
+2026-05-04 19:17:05,532 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for C-BTC-81000-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:05,536 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81000-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:05,537 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81000-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:05,545 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81000-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:05,789 - ERROR - [kashikarvikram94@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81000-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 19:17:05,791 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81000-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 19:17:05,792 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81000-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:05,793 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81000-050526. error={'code': 'invalid_api_key'}
+2026-05-04 19:17:05,797 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81000-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:05,798 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81000-050526. error={'code': 'invalid_api_key'}
+2026-05-04 19:17:05,801 - ERROR - [palash.15jain@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81000-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 19:17:05,807 - INFO - CALL trade taken: C-BTC-81000-050526 sell @ 57.47 | strike=81000.00 | sl=172.00 | reason=INITIAL_ENTRY
+2026-05-04 19:17:05,946 - INFO - Refreshed live users before order placement. active_users=11
+2026-05-04 19:17:05,947 - INFO - Starting INITIAL_ENTRY across 11 accounts for P-BTC-76800-050526
+2026-05-04 19:17:06,127 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:06,129 - ERROR - [kashikarvikram94@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:06,132 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:06,134 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:06,134 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:06,135 - ERROR - [palash.15jain@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:06,136 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:06,190 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:17:06,191 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'invalid_api_key'}
+2026-05-04 19:17:06,446 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'invalid_api_key'}
+2026-05-04 19:17:06,447 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 19:17:06,451 - INFO - PUT trade taken: P-BTC-76800-050526 sell @ 63.58 | strike=76800.00 | sl=191.00 | reason=INITIAL_ENTRY
+2026-05-04 19:17:06,452 - INFO - Session strikes selected: session=STR2 ATM=79000.00 step=200.00 call=C-BTC-81000-050526(81000.00) put=P-BTC-76800-050526(76800.00)
+2026-05-04 19:17:07,272 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-04 19:17:08,423 - INFO - Position update sent successfully
+2026-05-04 19:21:34,761 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-04 19:21:34,762 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=11
+2026-05-04 19:21:34,762 - INFO - Configured session=BTC 00:00 STRANGLE entry=19:22 exit=19:23 otm_steps=10
+2026-05-04 19:21:34,763 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:30 otm_steps=5
+2026-05-04 19:22:00,774 - INFO - Active session=BTC 00:00 STRANGLE trade_date=2026-05-04 entry=19:22 exit=19:23 otm_steps=10
+2026-05-04 19:22:01,855 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-04 19:22:04,047 - INFO - Position update sent successfully
+2026-05-04 19:22:04,049 - INFO - State reset for trade_date=2026-05-04 session=STR2
+2026-05-04 19:22:04,794 - INFO - Universe expiry selected: 05-05-2026
+2026-05-04 19:22:05,347 - INFO - Refreshed live users before order placement. active_users=11
+2026-05-04 19:22:05,348 - INFO - Starting INITIAL_ENTRY across 11 accounts for C-BTC-80800-050526
+2026-05-04 19:22:05,590 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for C-BTC-80800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:22:05,592 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for C-BTC-80800-050526. error={'code': 'invalid_api_key'}
+2026-05-04 19:22:05,592 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for C-BTC-80800-050526. error={'code': 'invalid_api_key'}
+2026-05-04 19:22:05,593 - ERROR - [palash.15jain@gmail.com] INITIAL_ENTRY entry failed for C-BTC-80800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 19:22:05,594 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for C-BTC-80800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:22:05,595 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for C-BTC-80800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:22:05,841 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for C-BTC-80800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:22:05,843 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for C-BTC-80800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:22:05,844 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for C-BTC-80800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 19:22:05,845 - ERROR - [kashikarvikram94@gmail.com] INITIAL_ENTRY entry failed for C-BTC-80800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 19:22:05,846 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for C-BTC-80800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:22:05,850 - INFO - CALL trade taken: C-BTC-80800-050526 sell @ 65.21 | strike=80800.00 | sl=196.00 | reason=INITIAL_ENTRY
+2026-05-04 19:22:06,005 - INFO - Refreshed live users before order placement. active_users=11
+2026-05-04 19:22:06,005 - INFO - Starting INITIAL_ENTRY across 11 accounts for P-BTC-76800-050526
+2026-05-04 19:22:06,197 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'invalid_api_key'}
+2026-05-04 19:22:06,204 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:22:06,206 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:22:06,231 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:22:06,232 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'invalid_api_key'}
+2026-05-04 19:22:06,236 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:22:06,237 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:22:06,237 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 19:22:06,500 - ERROR - [palash.15jain@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 19:22:06,502 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for P-BTC-76800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 19:22:06,993 - INFO - [kashikarvikram94@gmail.com] INITIAL_ENTRY sell order placed for P-BTC-76800-050526 qty=1 ref_price=66.9984398 entry_id=1301959384
+2026-05-04 19:22:07,656 - INFO - [kashikarvikram94@gmail.com] SL order placed for P-BTC-76800-050526 qty=1 sl=201.0 sl_id=1301959407
+2026-05-04 19:22:07,660 - INFO - PUT trade taken: P-BTC-76800-050526 sell @ 67.00 | strike=76800.00 | sl=201.00 | reason=INITIAL_ENTRY
+2026-05-04 19:22:07,661 - INFO - Session strikes selected: session=STR2 ATM=78800.00 step=200.00 call=C-BTC-80800-050526(80800.00) put=P-BTC-76800-050526(76800.00)
+2026-05-04 19:22:07,899 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-04 19:22:09,134 - INFO - Position update sent successfully
+2026-05-04 19:23:00,348 - INFO - Refreshed live users before order placement. active_users=11
+2026-05-04 19:23:00,350 - INFO - Starting EOD_EXIT across 11 accounts for C-BTC-80800-050526
+2026-05-04 19:23:00,351 - INFO - [anm2780@gmail.com] Skipping exit for C-BTC-80800-050526: No entry record found.
+2026-05-04 19:23:00,352 - INFO - [asksaran.biostathelp@gmail.com] Skipping exit for C-BTC-80800-050526: No entry record found.
+2026-05-04 19:23:00,353 - INFO - [captgourav@gmail.com] Skipping exit for C-BTC-80800-050526: No entry record found.
+2026-05-04 19:23:00,354 - INFO - [jithu.000@gmail.com] Skipping exit for C-BTC-80800-050526: No entry record found.
+2026-05-04 19:23:00,355 - INFO - [kashikarvikram94@gmail.com] Skipping exit for C-BTC-80800-050526: No entry record found.
+2026-05-04 19:23:00,355 - INFO - [neerajrajput14300@gmail.com] Skipping exit for C-BTC-80800-050526: No entry record found.
+2026-05-04 19:23:00,356 - INFO - [nicepolyplast@yahoo.com] Skipping exit for C-BTC-80800-050526: No entry record found.
+2026-05-04 19:23:00,356 - INFO - [palash.15jain@gmail.com] Skipping exit for C-BTC-80800-050526: No entry record found.
+2026-05-04 19:23:00,357 - INFO - [sachin.c9099@gmail.com] Skipping exit for C-BTC-80800-050526: No entry record found.
+2026-05-04 19:23:00,357 - INFO - [tpaspharma@gmail.com] Skipping exit for C-BTC-80800-050526: No entry record found.
+2026-05-04 19:23:00,358 - INFO - [visionplusbrd@gmail.com] Skipping exit for C-BTC-80800-050526: No entry record found.
+2026-05-04 19:23:00,359 - INFO - CALL exit triggered: C-BTC-80800-050526 | reason=EOD_EXIT | last_ref_entry=65.21
+2026-05-04 19:23:00,666 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-04 19:23:01,677 - INFO - Position update sent successfully
+2026-05-04 19:23:01,740 - INFO - Refreshed live users before order placement. active_users=11
+2026-05-04 19:23:01,741 - INFO - Starting EOD_EXIT across 11 accounts for P-BTC-76800-050526
+2026-05-04 19:23:01,742 - INFO - [anm2780@gmail.com] Skipping exit for P-BTC-76800-050526: No entry record found.
+2026-05-04 19:23:01,743 - INFO - [asksaran.biostathelp@gmail.com] Skipping exit for P-BTC-76800-050526: No entry record found.
+2026-05-04 19:23:01,744 - INFO - [captgourav@gmail.com] Skipping exit for P-BTC-76800-050526: No entry record found.
+2026-05-04 19:23:01,744 - INFO - [jithu.000@gmail.com] Skipping exit for P-BTC-76800-050526: No entry record found.
+2026-05-04 19:23:01,746 - INFO - [neerajrajput14300@gmail.com] Skipping exit for P-BTC-76800-050526: No entry record found.
+2026-05-04 19:23:01,747 - INFO - [nicepolyplast@yahoo.com] Skipping exit for P-BTC-76800-050526: No entry record found.
+2026-05-04 19:23:01,747 - INFO - [palash.15jain@gmail.com] Skipping exit for P-BTC-76800-050526: No entry record found.
+2026-05-04 19:23:01,748 - INFO - [sachin.c9099@gmail.com] Skipping exit for P-BTC-76800-050526: No entry record found.
+2026-05-04 19:23:01,748 - INFO - [tpaspharma@gmail.com] Skipping exit for P-BTC-76800-050526: No entry record found.
+2026-05-04 19:23:01,749 - INFO - [visionplusbrd@gmail.com] Skipping exit for P-BTC-76800-050526: No entry record found.
+2026-05-04 19:23:02,562 - INFO - [kashikarvikram94@gmail.com] SL cancelled. id=1301959407
+2026-05-04 19:23:03,476 - INFO - [kashikarvikram94@gmail.com] EOD_EXIT exit order placed for P-BTC-76800-050526 qty=1 exit_id=1301960368
+2026-05-04 19:23:03,478 - INFO - PUT exit triggered: P-BTC-76800-050526 | reason=EOD_EXIT | last_ref_entry=67.00
+2026-05-04 19:23:03,727 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-04 19:23:05,480 - INFO - Position update sent successfully
+2026-05-04 19:23:05,483 - INFO - Session exit complete outside active window for 2026-05-04 session=STR2
+2026-05-04 19:23:05,485 - INFO - No active session. Waiting for next configured window.
+2026-05-04 20:40:46,286 - INFO - --- BTC_ShortStrangle STRATEGY STARTED ---
+2026-05-04 20:40:46,288 - INFO - symbol=BTCUSD underlying=BTC qty=1 sl_multiplier=3.0 accounts=11
+2026-05-04 20:40:46,289 - INFO - Configured session=BTC 00:00 STRANGLE entry=20:41 exit=20:43 otm_steps=6
+2026-05-04 20:40:46,290 - INFO - Configured session=BTC 09:35 STRANGLE entry=09:35 exit=17:30 otm_steps=5
+2026-05-04 20:41:00,300 - INFO - Active session=BTC 00:00 STRANGLE trade_date=2026-05-04 entry=20:41 exit=20:43 otm_steps=6
+2026-05-04 20:41:01,240 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-04 20:41:02,559 - INFO - Position update sent successfully
+2026-05-04 20:41:02,567 - INFO - State reset for trade_date=2026-05-04 session=STR2
+2026-05-04 20:41:03,819 - INFO - Universe expiry selected: 05-05-2026
+2026-05-04 20:41:05,297 - INFO - Refreshed live users before order placement. active_users=11
+2026-05-04 20:41:05,298 - INFO - Starting INITIAL_ENTRY across 11 accounts for C-BTC-81200-050526
+2026-05-04 20:41:06,246 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81200-050526. error={'code': 'invalid_api_key'}
+2026-05-04 20:41:06,251 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81200-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 20:41:06,255 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81200-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 20:41:06,259 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for C-BTC-81200-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 20:41:06,263 - ERROR - [palash.15jain@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81200-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 20:41:06,265 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81200-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 20:41:06,269 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81200-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 20:41:06,272 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81200-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 20:41:06,275 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81200-050526. error={'code': 'invalid_api_key'}
+2026-05-04 20:41:06,278 - ERROR - [kashikarvikram94@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81200-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 20:41:06,504 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for C-BTC-81200-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 20:41:06,508 - INFO - CALL trade taken: C-BTC-81200-050526 sell @ 138.02 | strike=81200.00 | sl=414.00 | reason=INITIAL_ENTRY
+2026-05-04 20:41:06,780 - INFO - Refreshed live users before order placement. active_users=11
+2026-05-04 20:41:06,781 - INFO - Starting INITIAL_ENTRY across 11 accounts for P-BTC-78800-050526
+2026-05-04 20:41:06,991 - ERROR - [palash.15jain@gmail.com] INITIAL_ENTRY entry failed for P-BTC-78800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 20:41:07,013 - ERROR - [sachin.c9099@gmail.com] INITIAL_ENTRY entry failed for P-BTC-78800-050526. error={'code': 'invalid_api_key'}
+2026-05-04 20:41:07,027 - ERROR - [nicepolyplast@yahoo.com] INITIAL_ENTRY entry failed for P-BTC-78800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 20:41:07,107 - ERROR - [tpaspharma@gmail.com] INITIAL_ENTRY entry failed for P-BTC-78800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 20:41:07,109 - ERROR - [neerajrajput14300@gmail.com] INITIAL_ENTRY entry failed for P-BTC-78800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 20:41:07,110 - ERROR - [jithu.000@gmail.com] INITIAL_ENTRY entry failed for P-BTC-78800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 20:41:07,112 - ERROR - [anm2780@gmail.com] INITIAL_ENTRY entry failed for P-BTC-78800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 20:41:07,113 - ERROR - [asksaran.biostathelp@gmail.com] INITIAL_ENTRY entry failed for P-BTC-78800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '2401:4900:8816:6f88:70a3:f02e:67d2:d8aa'}}
+2026-05-04 20:41:07,114 - ERROR - [captgourav@gmail.com] INITIAL_ENTRY entry failed for P-BTC-78800-050526. error={'code': 'invalid_api_key'}
+2026-05-04 20:41:07,115 - ERROR - [visionplusbrd@gmail.com] INITIAL_ENTRY entry failed for P-BTC-78800-050526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.206.89'}}
+2026-05-04 20:41:07,777 - INFO - [kashikarvikram94@gmail.com] INITIAL_ENTRY sell order placed for P-BTC-78800-050526 qty=1 ref_price=162.64033331 entry_id=1302143556
+2026-05-04 20:41:08,539 - INFO - [kashikarvikram94@gmail.com] SL order placed for P-BTC-78800-050526 qty=1 sl=488.0 sl_id=1302143591
+2026-05-04 20:41:08,543 - INFO - PUT trade taken: P-BTC-78800-050526 sell @ 162.64 | strike=78800.00 | sl=488.00 | reason=INITIAL_ENTRY
+2026-05-04 20:41:08,544 - INFO - Session strikes selected: session=STR2 ATM=80000.00 step=200.00 call=C-BTC-81200-050526(81200.00) put=P-BTC-78800-050526(78800.00)
+2026-05-04 20:41:09,699 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-04 20:41:10,954 - INFO - Position update sent successfully
+2026-05-04 20:43:00,109 - INFO - Refreshed live users before order placement. active_users=11
+2026-05-04 20:43:00,110 - INFO - Starting EOD_EXIT across 11 accounts for C-BTC-81200-050526
+2026-05-04 20:43:00,112 - INFO - [anm2780@gmail.com] Skipping exit for C-BTC-81200-050526: No entry record found.
+2026-05-04 20:43:00,113 - INFO - [asksaran.biostathelp@gmail.com] Skipping exit for C-BTC-81200-050526: No entry record found.
+2026-05-04 20:43:00,114 - INFO - [captgourav@gmail.com] Skipping exit for C-BTC-81200-050526: No entry record found.
+2026-05-04 20:43:00,114 - INFO - [jithu.000@gmail.com] Skipping exit for C-BTC-81200-050526: No entry record found.
+2026-05-04 20:43:00,115 - INFO - [kashikarvikram94@gmail.com] Skipping exit for C-BTC-81200-050526: No entry record found.
+2026-05-04 20:43:00,116 - INFO - [neerajrajput14300@gmail.com] Skipping exit for C-BTC-81200-050526: No entry record found.
+2026-05-04 20:43:00,116 - INFO - [nicepolyplast@yahoo.com] Skipping exit for C-BTC-81200-050526: No entry record found.
+2026-05-04 20:43:00,117 - INFO - [palash.15jain@gmail.com] Skipping exit for C-BTC-81200-050526: No entry record found.
+2026-05-04 20:43:00,117 - INFO - [sachin.c9099@gmail.com] Skipping exit for C-BTC-81200-050526: No entry record found.
+2026-05-04 20:43:00,118 - INFO - [tpaspharma@gmail.com] Skipping exit for C-BTC-81200-050526: No entry record found.
+2026-05-04 20:43:00,119 - INFO - [visionplusbrd@gmail.com] Skipping exit for C-BTC-81200-050526: No entry record found.
+2026-05-04 20:43:00,121 - INFO - CALL exit triggered: C-BTC-81200-050526 | reason=EOD_EXIT | last_ref_entry=138.02
+2026-05-04 20:43:00,351 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-04 20:43:02,026 - INFO - Position update sent successfully
+2026-05-04 20:43:02,176 - INFO - Refreshed live users before order placement. active_users=11
+2026-05-04 20:43:02,178 - INFO - Starting EOD_EXIT across 11 accounts for P-BTC-78800-050526
+2026-05-04 20:43:02,180 - INFO - [anm2780@gmail.com] Skipping exit for P-BTC-78800-050526: No entry record found.
+2026-05-04 20:43:02,180 - INFO - [asksaran.biostathelp@gmail.com] Skipping exit for P-BTC-78800-050526: No entry record found.
+2026-05-04 20:43:02,181 - INFO - [captgourav@gmail.com] Skipping exit for P-BTC-78800-050526: No entry record found.
+2026-05-04 20:43:02,182 - INFO - [jithu.000@gmail.com] Skipping exit for P-BTC-78800-050526: No entry record found.
+2026-05-04 20:43:02,184 - INFO - [neerajrajput14300@gmail.com] Skipping exit for P-BTC-78800-050526: No entry record found.
+2026-05-04 20:43:02,185 - INFO - [nicepolyplast@yahoo.com] Skipping exit for P-BTC-78800-050526: No entry record found.
+2026-05-04 20:43:02,186 - INFO - [palash.15jain@gmail.com] Skipping exit for P-BTC-78800-050526: No entry record found.
+2026-05-04 20:43:02,187 - INFO - [sachin.c9099@gmail.com] Skipping exit for P-BTC-78800-050526: No entry record found.
+2026-05-04 20:43:02,187 - INFO - [tpaspharma@gmail.com] Skipping exit for P-BTC-78800-050526: No entry record found.
+2026-05-04 20:43:02,188 - INFO - [visionplusbrd@gmail.com] Skipping exit for P-BTC-78800-050526: No entry record found.
+2026-05-04 20:43:03,184 - INFO - [kashikarvikram94@gmail.com] SL cancelled. id=1302143591
+2026-05-04 20:43:04,265 - INFO - [kashikarvikram94@gmail.com] EOD_EXIT exit order placed for P-BTC-78800-050526 qty=1 exit_id=1302149040
+2026-05-04 20:43:04,269 - INFO - PUT exit triggered: P-BTC-78800-050526 | reason=EOD_EXIT | last_ref_entry=162.64
+2026-05-04 20:43:04,523 - INFO - Positions saved for strategy BTC_ShortStrangle
+2026-05-04 20:43:06,657 - INFO - Position update sent successfully
+2026-05-04 20:43:06,660 - INFO - Session exit complete outside active window for 2026-05-04 session=STR2
+2026-05-04 20:43:06,661 - INFO - No active session. Waiting for next configured window.

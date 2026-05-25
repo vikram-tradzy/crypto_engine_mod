@@ -1,0 +1,10 @@
+{
+  "trade_date": null,
+  "call": {},
+  "put": {},
+  "meta": {
+    "selection_done": false,
+    "expiry": null,
+    "session_key": null
+  }
+}

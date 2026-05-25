@@ -1,0 +1,83 @@
+2026-05-22 11:23:08,726 - INFO - --- BTC_OPTION_TREND STRATEGY STARTED ---
+2026-05-22 11:23:08,727 - INFO - symbol=BTCUSD underlying=BTC qty=1 accounts=2
+2026-05-22 11:23:08,728 - INFO - Configured session=BTC 18:00 OTM5 TRIGGER BUY entry=10:00 exit=17:00 otm_steps=5
+2026-05-22 11:23:08,730 - INFO - Resetting positions on start as per configuration
+2026-05-22 11:23:10,029 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 11:23:11,808 - INFO - Position update sent successfully
+2026-05-22 11:23:11,836 - INFO - Active session=BTC 18:00 OTM5 TRIGGER BUY trade_date=2026-05-22 entry=10:00 exit=17:00 otm_steps=5
+2026-05-22 11:23:12,104 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 11:23:13,588 - INFO - Position update sent successfully
+2026-05-22 11:23:13,592 - INFO - State reset for trade_date=2026-05-22 session=STR1
+2026-05-22 11:23:14,206 - INFO - Universe expiry selected: 22-05-2026
+2026-05-22 11:23:15,150 - INFO - CALL virtual mark created: C-BTC-78200-220526 entry_ref=29.02 | trigger=30.00 | strike=78200.00
+2026-05-22 11:23:15,152 - INFO - PUT virtual mark created: P-BTC-77200-220526 entry_ref=36.58 | trigger=38.00 | strike=77200.00
+2026-05-22 11:23:15,153 - INFO - Session strikes marked: session=STR1 ATM=77700.00 step=100.00 call=C-BTC-78200-220526(78200.00) put=P-BTC-77200-220526(77200.00)
+2026-05-22 11:23:15,481 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 11:23:17,126 - INFO - Position update sent successfully
+2026-05-22 11:23:18,675 - INFO - Universe expiry selected: 22-05-2026
+2026-05-22 11:23:18,755 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-22 11:23:18,756 - INFO - Starting STOPLOSS_TRIGGER_BUY across 2 executable accounts for P-BTC-77200-220526
+2026-05-22 11:23:19,135 - ERROR - [nareshkotak21@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-77200-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-22 11:23:20,285 - INFO - [kashikarvikram94@gmail.com] STOPLOSS_TRIGGER_BUY buy order placed for P-BTC-77200-220526 qty=1 ref_price=38.90374444 entry_id=1326585499
+2026-05-22 11:23:20,991 - INFO - [kashikarvikram94@gmail.com] SL order placed for P-BTC-77200-220526 qty=1 sl=35.0 sl_id=1326585512
+2026-05-22 11:23:21,020 - INFO - PUT buy triggered: P-BTC-77200-220526 buy @ 38.90 | strike=77200.00 | sl=35.00
+2026-05-22 11:23:21,650 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 11:23:22,843 - INFO - Position update sent successfully
+2026-05-22 11:26:39,009 - INFO - PUT trailing SL updated: P-BTC-77200-220526 | option_entry=38.90 | option_now=50.51 | sl=45.00
+2026-05-22 11:26:39,170 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 11:26:40,439 - INFO - Position update sent successfully
+2026-05-22 11:27:49,503 - INFO - PUT trailing SL updated: P-BTC-77200-220526 | option_entry=38.90 | option_now=61.39 | sl=55.00
+2026-05-22 11:27:49,771 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 11:27:51,075 - INFO - Position update sent successfully
+2026-05-22 11:28:29,112 - INFO - PUT trailing SL updated: P-BTC-77200-220526 | option_entry=38.90 | option_now=69.39 | sl=65.00
+2026-05-22 11:28:29,265 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 11:28:30,515 - INFO - Position update sent successfully
+2026-05-22 11:28:34,522 - INFO - PUT trailing SL updated: P-BTC-77200-220526 | option_entry=38.90 | option_now=79.39 | sl=75.00
+2026-05-22 11:28:34,772 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 11:28:36,107 - INFO - Position update sent successfully
+2026-05-22 11:28:40,227 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-22 11:28:40,229 - INFO - Recording stop-loss hit across 2 executable accounts for P-BTC-77200-220526
+2026-05-22 11:28:40,232 - INFO - [kashikarvikram94@gmail.com] stop-loss recorded for P-BTC-77200-220526 sl_id=1326585512
+2026-05-22 11:28:40,233 - INFO - [nareshkotak21@gmail.com] stop-loss recorded for P-BTC-77200-220526 sl_id=None
+2026-05-22 11:28:40,362 - INFO - Trade saved successfully for BTC_OPTION_TREND: P-BTC-77200-220526
+2026-05-22 11:28:40,364 - INFO - PUT stop-loss hit: P-BTC-77200-220526 @ 74.40 | entry=38.90 | sl=75.00
+2026-05-22 11:28:40,774 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 11:28:42,173 - INFO - Position update sent successfully
+2026-05-22 11:44:00,647 - INFO - --- BTC_OPTION_TREND STRATEGY STARTED ---
+2026-05-22 11:44:00,649 - INFO - symbol=BTCUSD underlying=BTC qty=1 accounts=2
+2026-05-22 11:44:00,652 - INFO - Configured session=BTC 18:00 OTM5 TRIGGER BUY entry=10:00 exit=17:00 otm_steps=5
+2026-05-22 11:44:00,653 - INFO - Resetting positions on start as per configuration
+2026-05-22 11:44:02,023 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 11:44:04,021 - INFO - Position update sent successfully
+2026-05-22 11:44:04,024 - INFO - Active session=BTC 18:00 OTM5 TRIGGER BUY trade_date=2026-05-22 entry=10:00 exit=17:00 otm_steps=5
+2026-05-22 11:44:04,321 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 11:44:05,999 - INFO - Position update sent successfully
+2026-05-22 11:44:06,004 - INFO - State reset for trade_date=2026-05-22 session=STR1
+2026-05-22 11:44:06,849 - INFO - Universe expiry selected: 22-05-2026
+2026-05-22 11:44:07,767 - INFO - CALL virtual mark created: C-BTC-78000-220526 entry_ref=31.17 | trigger=33.00 | strike=78000.00
+2026-05-22 11:44:07,769 - INFO - PUT virtual mark created: P-BTC-77000-220526 entry_ref=33.75 | trigger=35.00 | strike=77000.00
+2026-05-22 11:44:07,770 - INFO - Session strikes marked: session=STR1 ATM=77500.00 step=100.00 call=C-BTC-78000-220526(78000.00) put=P-BTC-77000-220526(77000.00)
+2026-05-22 11:44:08,047 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 11:44:09,150 - INFO - Position update sent successfully
+2026-05-22 11:45:09,951 - INFO - Universe expiry selected: 22-05-2026
+2026-05-22 11:45:10,018 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-22 11:45:10,020 - INFO - Starting STOPLOSS_TRIGGER_BUY across 2 executable accounts for P-BTC-77000-220526
+2026-05-22 11:45:10,571 - ERROR - [nareshkotak21@gmail.com] STOPLOSS_TRIGGER_BUY entry failed for P-BTC-77000-220526. error={'code': 'ip_not_whitelisted_for_api_key', 'context': {'client_ip': '106.222.205.125'}}
+2026-05-22 11:45:11,318 - INFO - [kashikarvikram94@gmail.com] STOPLOSS_TRIGGER_BUY buy order placed for P-BTC-77000-220526 qty=1 ref_price=35.42446076 entry_id=1326609056
+2026-05-22 11:45:12,139 - INFO - [kashikarvikram94@gmail.com] SL order placed for P-BTC-77000-220526 qty=1 sl=32.0 sl_id=1326609090
+2026-05-22 11:45:12,145 - INFO - PUT buy triggered: P-BTC-77000-220526 buy @ 35.42 | strike=77000.00 | sl=32.00
+2026-05-22 11:45:12,555 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 11:45:13,946 - INFO - Position update sent successfully
+2026-05-22 12:16:38,060 - INFO - Refreshed live users before order placement. active_users=2
+2026-05-22 12:16:38,061 - INFO - Starting TRAILING_SL_HIT across 2 executable accounts for P-BTC-77000-220526
+2026-05-22 12:16:38,066 - INFO - [nareshkotak21@gmail.com] Skipping exit for P-BTC-77000-220526: No entry record found.
+2026-05-22 12:16:38,917 - ERROR - [kashikarvikram94@gmail.com] TRAILING_SL_HIT exit failed for P-BTC-77000-220526. error={'code': 'no_position_for_reduce_only'}
+2026-05-22 12:16:39,152 - INFO - Trade saved successfully for BTC_OPTION_TREND: P-BTC-77000-220526
+2026-05-22 12:16:39,153 - INFO - PUT exit triggered: P-BTC-77000-220526 | reason=TRAILING_SL_HIT | entry=35.42 | exit_price=31.25
+2026-05-22 12:16:39,635 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 12:16:41,384 - INFO - Position update sent successfully
+2026-05-22 17:00:00,371 - INFO - CALL watch expired without trade: C-BTC-78000-220526 | reason=EOD_EXIT
+2026-05-22 17:00:01,235 - INFO - Positions saved for strategy BTC_OPTION_TREND
+2026-05-22 17:00:02,443 - INFO - Position update sent successfully
+2026-05-22 17:00:02,449 - INFO - Session exit complete outside active window for session=STR1
+2026-05-22 17:00:02,451 - INFO - No active session. Waiting for next configured window.
